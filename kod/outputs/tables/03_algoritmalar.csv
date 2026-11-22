@@ -1,0 +1,5 @@
+﻿algoritma,kume,gurultu,silhouette,DB,en_kucuk_pay,en_buyuk_pay,kararlilik_ARI,KMeans_ile_ARI
+K-Means,3,0.0,0.171,1.829,0.306,0.359,0.92,1.0
+Ward (hiyerarşik),3,0.0,0.129,2.19,0.317,0.342,0.401,0.494
+Gauss karışımı,3,0.0,0.16,1.893,0.27,0.374,0.833,0.755
+DBSCAN,2,0.39,0.064,1.177,0.003,0.607,,0.04

@@ -1,0 +1,10 @@
+﻿,ARI
+60 bin başvuruyla kurulsa (795 bin yerine),0.948
+"Farklı başlangıç (seed), 795 bin",0.966
+PCA 4 bileşen,0.902
+PCA 6 bileşen,0.917
+PCA 12 bileşen,0.883
+PCA'sız (34 sütun),0.886
+log(1+x) dönüşümü,0.797
+yalnızca z-skoru,0.457
+Ölçeksiz,0.169
