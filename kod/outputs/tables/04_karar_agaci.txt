@@ -1,0 +1,22 @@
+|--- proposed_credit_limit <= 350.0
+|   |--- current_address_months_count <= 37.5
+|   |   |--- prev_address_months_count_eksik <= 0.5
+|   |   |   |--- class: 1
+|   |   |--- prev_address_months_count_eksik >  0.5
+|   |   |   |--- class: 1
+|   |--- current_address_months_count >  37.5
+|   |   |--- current_address_months_count <= 68.5
+|   |   |   |--- class: 2
+|   |   |--- current_address_months_count >  68.5
+|   |   |   |--- class: 2
+|--- proposed_credit_limit >  350.0
+|   |--- credit_risk_score <= 142.5
+|   |   |--- current_address_months_count <= 33.5
+|   |   |   |--- class: 1
+|   |   |--- current_address_months_count >  33.5
+|   |   |   |--- class: 0
+|   |--- credit_risk_score >  142.5
+|   |   |--- current_address_months_count <= 16.5
+|   |   |   |--- class: 0
+|   |   |--- current_address_months_count >  16.5
+|   |   |   |--- class: 0
