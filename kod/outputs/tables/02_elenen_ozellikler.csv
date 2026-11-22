@@ -1,0 +1,14 @@
+﻿sutun,kural,deger
+fraud_bool,Etiket: gizli,dış doğrulama için saklandı
+month,Zaman,yalnızca kararlılık analizi
+device_fraud_count,Tek değer,%100 aynı
+device_distinct_emails_8w,Neredeyse sabit,0.965
+foreign_request,Neredeyse sabit,0.974
+source,Neredeyse sabit,0.993
+velocity_6h,Zamana kayıyor (PSI),0.39
+velocity_24h,Zamana kayıyor (PSI),0.77
+velocity_4w,Zamana kayıyor (PSI),3.70
+prev_address_months_count,Yarıdan fazlası eksik,0.715; göstergesi kaldı
+intended_balcon_amount,Yarıdan fazlası eksik,0.737; göstergesi kaldı
+payment_type,Aynı bilgiyi tekrar ediyor (ρ),0.91
+customer_age,Korunan özellik,yalnızca adillik analizi (RQ3)
