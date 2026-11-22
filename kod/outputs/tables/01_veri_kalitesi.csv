@@ -1,0 +1,7 @@
+﻿boyut,bulgu
+Doğruluk (accuracy),"Veri sentetik (gerçek verinin GAN tabanlı kopyası); bireysel kayıtlar gerçek kişi değil, dağılımlar gerçeği temsil eder. velocity_6h'de fiziksel olarak imkânsız negatif değer: 44 kayıt."
+Tamlık (completeness),"NaN yok; ancak 6 sütunda eksiklik -1/negatif ile kodlu. En yüksek: önceki adres %71,3, başlangıç tutarı %74,3."
+Tutarlılık (consistency),Tekrarlanan satır: 0. Yaş 10 olan 20.987 başvuru (onluğa yuvarlama nedeniyle 10–14 yaş) iş kuralı açısından şüpheli ama veride tutulur.
+Güncellik (timeliness),"8 aylık dönem; ay değişkeni zaman sırası verir. Hız (velocity) değişkenleri aya güçlü bağlı (velocity_4w ile ay arasında Spearman ≈ -0,85) → kümeler takvimi öğrenebilir (02, zaman tuzağı)."
+Bütünlük (integrity),"Tek tablo, kimlik sütunu yok; tablolar arası ilişki sorunu yok."
+Biçime uygunluk (conformity),"Kategorik düzeyler anonim kodlu (AA–AE, BA–BG, CA–CG); tüm değerler veri sözlüğündeki aralıklarda. device_fraud_count bu sürümde sabit (hep 0) → bilgi taşımaz, çıkarılır."

@@ -1,0 +1,33 @@
+﻿sutun,turkce_ad,tur,olcek,benzersiz,aralik_veya_duzeyler,eksik_orani,aciklama
+fraud_bool,Sahte başvuru,Etiket,İkili,2,0 – 1,0.0,Başvuru sahte mi (1) yoksa meşru mu (0); kümelemede gizli
+income,Gelir (desil),Sayısal,Sıralı,9,"0,10 – 0,90",0.0,"Başvuranın yıllık geliri, ondalık dilim (desil) olarak"
+name_email_similarity,E-posta–isim benzerliği,Sayısal,Oran,998861,"0,00 – 1,00",0.0,E-posta adresi ile başvuranın adı arasındaki benzerlik (yüksek = benzer)
+prev_address_months_count,Önceki adreste süre (ay),Sayısal,Oran,374,5 – 383,0.71292,Önceki kayıtlı adreste geçen ay sayısı (-1 = eksik)
+current_address_months_count,Mevcut adreste süre (ay),Sayısal,Oran,423,0 – 428,0.004254,Mevcut adreste geçen ay sayısı (-1 = eksik)
+customer_age,Yaş (onluk),Sayısal,Sıralı,9,10 – 90,0.0,"Başvuranın yaşı, onluğa yuvarlanmış"
+days_since_request,Başvurudan beri geçen gün,Sayısal,Oran,989330,"0,00 – 78,46",0.0,Başvurudan bu yana geçen gün
+intended_balcon_amount,Başlangıç transfer tutarı,Sayısal,Oran,994971,"0,00 – 112,96",0.742523,Başvuruda aktarılmak istenen başlangıç tutarı (negatif = eksik)
+payment_type,Ödeme planı türü,Kategorik,Nominal,5,"AA, AB, AC, AD, AE",0.0,Kredi ödeme planı türü (anonim düzeyler)
+zip_count_4w,Aynı posta kodunda başvuru (4 hf),Sayısal,Oran,6306,1 – 6.700,0.0,Son 4 haftada aynı posta kodundan gelen başvuru sayısı
+velocity_6h,Başvuru hızı (6 sa),Sayısal,Oran,998687,"-170,60 – 16.715,57",0.0,Son 6 saatte saat başına ortalama başvuru (başvuru hızı)
+velocity_24h,Başvuru hızı (24 sa),Sayısal,Oran,998940,"1.300,31 – 9.506,90",0.0,Son 24 saatte saat başına ortalama başvuru
+velocity_4w,Başvuru hızı (4 hf),Sayısal,Oran,998318,"2.825,75 – 6.994,76",0.0,Son 4 haftada saat başına ortalama başvuru
+bank_branch_count_8w,Şubedeki başvuru (8 hf),Sayısal,Oran,2326,0 – 2.385,0.0,Seçilen şubeye son 8 haftada gelen başvuru sayısı
+date_of_birth_distinct_emails_4w,Aynı doğum tarihli e-posta (4 hf),Sayısal,Oran,40,0 – 39,0.0,Son 4 haftada aynı doğum tarihli başvurulardaki farklı e-posta sayısı
+employment_status,İstihdam durumu,Kategorik,Nominal,7,"CA, CB, CC, CD, CE, CF, CG",0.0,İstihdam durumu (anonim düzeyler)
+credit_risk_score,Kredi risk skoru,Sayısal,Aralık,551,-170 – 389,0.0,Bankanın iç başvuru risk skoru (negatif olabilir; gerçek sıfır yok)
+email_is_free,Ücretsiz e-posta,İkili,İkili,2,0 – 1,0.0,E-posta alan adı ücretsiz (1) / ücretli (0)
+housing_status,Konut durumu,Kategorik,Nominal,7,"BA, BB, BC, BD, BE, BF, BG",0.0,Konut durumu (anonim düzeyler)
+phone_home_valid,Ev telefonu geçerli,İkili,İkili,2,0 – 1,0.0,Verilen ev telefonu geçerli mi
+phone_mobile_valid,Cep telefonu geçerli,İkili,İkili,2,0 – 1,0.0,Verilen cep telefonu geçerli mi
+bank_months_count,Önceki hesap yaşı (ay),Sayısal,Oran,33,1 – 32,0.253635,"Önceki banka hesabının yaşı, ay (-1 = eksik)"
+has_other_cards,Başka kartı var,İkili,İkili,2,0 – 1,0.0,Aynı bankadan başka kartı var mı
+proposed_credit_limit,Önerilen kredi limiti,Sayısal,Oran,12,"190,00 – 2.100,00",0.0,Başvurana önerilen kredi limiti
+foreign_request,Yurt dışından başvuru,İkili,İkili,2,0 – 1,0.0,Başvuru bankanın ülkesi dışından mı yapıldı
+source,Kaynak (web/uygulama),Kategorik,Nominal,2,"INTERNET, TELEAPP",0.0,Başvuru kanalı: tarayıcı (INTERNET) / uygulama (TELEAPP)
+session_length_in_minutes,Oturum süresi (dk),Sayısal,Oran,994887,"0,00 – 85,90",0.002015,"Banka sitesindeki oturum süresi, dakika (-1 = eksik)"
+device_os,Cihaz işletim sistemi,Kategorik,Nominal,5,"linux, macintosh, other, windows, x11",0.0,Başvurunun yapıldığı cihazın işletim sistemi
+keep_alive_session,Oturumu açık tut,İkili,İkili,2,0 – 1,0.0,Kullanıcının oturumu açık tutma tercihi
+device_distinct_emails_8w,Cihazdaki farklı e-posta (8 hf),Sayısal,Oran,4,0 – 2,0.000359,Son 8 haftada aynı cihazdan kullanılan farklı e-posta (-1 = eksik)
+device_fraud_count,Cihazın sahtecilik sayısı,Sayısal,Oran,1,0 – 0,0.0,Cihazla yapılmış sahte başvuru sayısı (bu sürümde hep 0)
+month,Ay,Zaman,Sıralı,8,0 – 7,0.0,Başvurunun yapıldığı ay (0-7)
