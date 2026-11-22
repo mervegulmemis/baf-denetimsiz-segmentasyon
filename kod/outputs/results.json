@@ -1,0 +1,5064 @@
+{
+ "01_tanimlayici": {
+  "genel": {
+   "satir": 1000000,
+   "sutun": 32,
+   "sayisal": 18,
+   "ikili": 6,
+   "kategorik": 5,
+   "nan_hucre": 0,
+   "tekrar_satir": 0,
+   "sahte_sayisi": 11029,
+   "sahte_orani": 0.011029,
+   "bellek_mb": 221.001488
+  },
+  "aylik": [
+   {
+    "month": 0,
+    "basvuru": 132440,
+    "sahte": 1500,
+    "oran": 0.011325883418906675
+   },
+   {
+    "month": 1,
+    "basvuru": 127620,
+    "sahte": 1198,
+    "oran": 0.009387243378780755
+   },
+   {
+    "month": 2,
+    "basvuru": 136979,
+    "sahte": 1198,
+    "oran": 0.008745866154666044
+   },
+   {
+    "month": 3,
+    "basvuru": 150936,
+    "sahte": 1392,
+    "oran": 0.009222451900143107
+   },
+   {
+    "month": 4,
+    "basvuru": 127691,
+    "sahte": 1452,
+    "oran": 0.011371200789405674
+   },
+   {
+    "month": 5,
+    "basvuru": 119323,
+    "sahte": 1411,
+    "oran": 0.01182504630289215
+   },
+   {
+    "month": 6,
+    "basvuru": 108168,
+    "sahte": 1450,
+    "oran": 0.013405073589231566
+   },
+   {
+    "month": 7,
+    "basvuru": 96843,
+    "sahte": 1428,
+    "oran": 0.014745515938167962
+   }
+  ],
+  "yas_grup": [
+   {
+    "grup": "Genç (<50)",
+    "size": 816987,
+    "mean": 0.008254721311355016,
+    "pay": 0.816987
+   },
+   {
+    "grup": "Yaşlı (50+)",
+    "size": 183013,
+    "mean": 0.023413637282597412,
+    "pay": 0.183013
+   }
+  ],
+  "yas_onluk": [
+   {
+    "customer_age": 10,
+    "size": 20987,
+    "mean": 0.0035259922809358175
+   },
+   {
+    "customer_age": 20,
+    "size": 245855,
+    "mean": 0.004901262939537532
+   },
+   {
+    "customer_age": 30,
+    "size": 311433,
+    "mean": 0.008313184537284102
+   },
+   {
+    "customer_age": 40,
+    "size": 238712,
+    "mean": 0.012047990884413017
+   },
+   {
+    "customer_age": 50,
+    "size": 140353,
+    "mean": 0.01998532272199383
+   },
+   {
+    "customer_age": 60,
+    "size": 34770,
+    "mean": 0.033045729076790334
+   },
+   {
+    "customer_age": 70,
+    "size": 6517,
+    "mean": 0.040355992020868495
+   },
+   {
+    "customer_age": 80,
+    "size": 1297,
+    "mean": 0.04934464148033924
+   },
+   {
+    "customer_age": 90,
+    "size": 76,
+    "mean": 0.05263157894736842
+   }
+  ],
+  "eksik": [
+   {
+    "index": "prev_address_months_count",
+    "eksik_orani": 0.71292,
+    "sahte|eksik": 0.014214778656791787,
+    "sahte|dolu": 0.00311759788212345,
+    "oran_kat": 4.559529225465683
+   },
+   {
+    "index": "current_address_months_count",
+    "eksik_orani": 0.004254,
+    "sahte|eksik": 0.003291020216267043,
+    "sahte|dolu": 0.011062057994709494,
+    "oran_kat": 0.2975052397882018
+   },
+   {
+    "index": "intended_balcon_amount",
+    "eksik_orani": 0.742523,
+    "sahte|eksik": 0.013126866103810926,
+    "sahte|dolu": 0.004979085510550457,
+    "oran_kat": 2.6364010170132026
+   },
+   {
+    "index": "bank_months_count",
+    "eksik_orani": 0.253635,
+    "sahte|eksik": 0.01632266840144302,
+    "sahte|dolu": 0.009230068398169797,
+    "oran_kat": 1.7684233417684743
+   },
+   {
+    "index": "session_length_in_minutes",
+    "eksik_orani": 0.002015,
+    "sahte|eksik": 0.008933002481389578,
+    "sahte|dolu": 0.011033231962404244,
+    "oran_kat": 0.8096451259095068
+   },
+   {
+    "index": "device_distinct_emails_8w",
+    "eksik_orani": 0.000359,
+    "sahte|eksik": 0.011142061281337047,
+    "sahte|dolu": 0.011028959396423316,
+    "oran_kat": 1.010254991504494
+   }
+  ],
+  "velocity6h_negatif": 44,
+  "yas10": 20987,
+  "etki_buyuklugu": {
+   "income": 0.6356,
+   "name_email_similarity": 0.3969,
+   "prev_address_months_count": 0.5859,
+   "current_address_months_count": 0.6333,
+   "customer_age": 0.6557,
+   "days_since_request": 0.4607,
+   "intended_balcon_amount": 0.5351,
+   "zip_count_4w": 0.5178,
+   "velocity_6h": 0.4544,
+   "velocity_24h": 0.471,
+   "velocity_4w": 0.4626,
+   "bank_branch_count_8w": 0.4112,
+   "date_of_birth_distinct_emails_4w": 0.3741,
+   "credit_risk_score": 0.6663,
+   "bank_months_count": 0.567,
+   "proposed_credit_limit": 0.6385,
+   "session_length_in_minutes": 0.5057,
+   "device_distinct_emails_8w": 0.5308
+  },
+  "spearman_hedef": {
+   "income": 0.0496,
+   "name_email_similarity": -0.0373,
+   "prev_address_months_count": 0.0166,
+   "current_address_months_count": 0.0483,
+   "customer_age": 0.0581,
+   "days_since_request": -0.0142,
+   "intended_balcon_amount": 0.0085,
+   "zip_count_4w": 0.0064,
+   "velocity_6h": -0.0165,
+   "velocity_24h": -0.0105,
+   "velocity_4w": -0.0135,
+   "bank_branch_count_8w": -0.0322,
+   "date_of_birth_distinct_emails_4w": -0.0456,
+   "credit_risk_score": 0.0602,
+   "bank_months_count": 0.0224,
+   "proposed_credit_limit": 0.0574,
+   "session_length_in_minutes": 0.0021,
+   "device_distinct_emails_8w": 0.0368,
+   "email_is_free": 0.0278,
+   "phone_home_valid": -0.0351,
+   "phone_mobile_valid": -0.0132,
+   "has_other_cards": -0.0352,
+   "foreign_request": 0.0169,
+   "keep_alive_session": -0.0503,
+   "month": 0.0129
+  },
+  "spearman_ay": {
+   "income": 0.1194,
+   "name_email_similarity": -0.0401,
+   "prev_address_months_count": 0.0849,
+   "current_address_months_count": -0.0091,
+   "customer_age": 0.0135,
+   "days_since_request": -0.0222,
+   "intended_balcon_amount": 0.0087,
+   "zip_count_4w": -0.2877,
+   "velocity_6h": -0.4137,
+   "velocity_24h": -0.5546,
+   "velocity_4w": -0.8539,
+   "bank_branch_count_8w": -0.0513,
+   "date_of_birth_distinct_emails_4w": -0.2328,
+   "credit_risk_score": 0.1921,
+   "bank_months_count": -0.0066,
+   "proposed_credit_limit": -0.0123,
+   "session_length_in_minutes": -0.1088,
+   "device_distinct_emails_8w": -0.0503,
+   "email_is_free": -0.0651,
+   "phone_home_valid": 0.0565,
+   "phone_mobile_valid": 0.0338,
+   "has_other_cards": 0.0467,
+   "foreign_request": -0.0185,
+   "keep_alive_session": -0.0264,
+   "fraud_bool": 0.0129
+  }
+ },
+ "02_on_isleme": {
+  "deney": {
+   "egitim_n": 200000,
+   "egitim_sahte": 1995,
+   "dogrulama_n": 119323,
+   "dogrulama_sahte": 1411
+  },
+  "eksik_mekanizma": [
+   {
+    "degisken": "prev_address_months_count",
+    "eksik_orani": 0.71292,
+    "sahte|eksik": 0.014214778656791787,
+    "sahte|dolu": 0.00311759788212345,
+    "ki_kare": 2309.7135673713556,
+    "p": 0.0,
+    "cramers_v": 0.04805947947461932,
+    "eksikligi_tahmin_AUC": 0.7482147093539855
+   },
+   {
+    "degisken": "current_address_months_count",
+    "eksik_orani": 0.004254,
+    "sahte|eksik": 0.003291020216267043,
+    "sahte|dolu": 0.011062057994709494,
+    "ki_kare": 22.745196811958397,
+    "p": 1.8496587565910337e-06,
+    "cramers_v": 0.004769192469586271,
+    "eksikligi_tahmin_AUC": 0.7371420464711469
+   },
+   {
+    "degisken": "intended_balcon_amount",
+    "eksik_orani": 0.742523,
+    "sahte|eksik": 0.013126866103810926,
+    "sahte|dolu": 0.004979085510550457,
+    "ki_kare": 1162.862756677143,
+    "p": 7.183960608535023e-255,
+    "cramers_v": 0.034100773549541996,
+    "eksikligi_tahmin_AUC": 0.9693501478070008
+   },
+   {
+    "degisken": "bank_months_count",
+    "eksik_orani": 0.253635,
+    "sahte|eksik": 0.01632266840144302,
+    "sahte|dolu": 0.009230068398169797,
+    "ki_kare": 872.4251410466827,
+    "p": 9.690970627306277e-192,
+    "cramers_v": 0.02953684378952299,
+    "eksikligi_tahmin_AUC": 0.9677055619222543
+   },
+   {
+    "degisken": "session_length_in_minutes",
+    "eksik_orani": 0.002015,
+    "sahte|eksik": 0.008933002481389578,
+    "sahte|dolu": 0.011033231962404244,
+    "ki_kare": 0.6320752655303002,
+    "p": 0.42659511321443555,
+    "cramers_v": 0.0007950316129125308,
+    "eksikligi_tahmin_AUC": 0.8809545441415048
+   }
+  ],
+  "satir_silme": {
+   "kalan_satir_orani": 0.06477,
+   "kalan_sahte_orani": 0.007253604134554357,
+   "tam_kayitta_sahte_orani": 0.0012351397251814111,
+   "genel_sahte_orani": 0.011029
+  },
+  "doldurma": [
+   {
+    "index": "Genel sabit (-1, ham kodlama)",
+    "pr_auc": 0.1532327655742496,
+    "roc_auc": 0.8810633333251591,
+    "recall_5fpr": 0.5038979447200567,
+    "iterasyon": 22.0
+   },
+   {
+    "index": "Ortalama",
+    "pr_auc": 0.14781879128549608,
+    "roc_auc": 0.8780283308014448,
+    "recall_5fpr": 0.49751948972360027,
+    "iterasyon": 25.0
+   },
+   {
+    "index": "Medyan",
+    "pr_auc": 0.1476719201128119,
+    "roc_auc": 0.8767421249274345,
+    "recall_5fpr": 0.4953933380581148,
+    "iterasyon": 21.0
+   },
+   {
+    "index": "Medyan + eksiklik göstergesi",
+    "pr_auc": 0.15375195040628073,
+    "roc_auc": 0.8825536277844462,
+    "recall_5fpr": 0.513111268603827,
+    "iterasyon": 32.0
+   },
+   {
+    "index": "Algoritmik (IterativeImputer) + gösterge",
+    "pr_auc": 0.1528889890164971,
+    "roc_auc": 0.8826351790707087,
+    "recall_5fpr": 0.5074415308291992,
+    "iterasyon": 27.0
+   }
+  ],
+  "aykiri_ozet": {
+   "en_az_bir_IQR_aykiri_satir": 0.558162,
+   "silinirse_giden_sahte": 0.6842868800435217,
+   "sahte|aykiri_satir": 0.013521164106478047,
+   "sahte|diger": 0.007880716461689578
+  },
+  "aykiri": [
+   {
+    "degisken": "proposed_credit_limit",
+    "IQR_aykiri_orani": 0.241742,
+    "z3_aykiri_orani": 0.006155,
+    "sahte|aykiri": 0.021101008513208296,
+    "sahte|normal": 0.007817919494420105
+   },
+   {
+    "degisken": "bank_branch_count_8w",
+    "IQR_aykiri_orani": 0.175243,
+    "z3_aykiri_orani": 0.040984,
+    "sahte|aykiri": 0.0074125642679022845,
+    "sahte|normal": 0.011797414268687625
+   },
+   {
+    "degisken": "days_since_request",
+    "IQR_aykiri_orani": 0.094834,
+    "z3_aykiri_orani": 0.017775,
+    "sahte|aykiri": 0.01297003184511884,
+    "sahte|normal": 0.01082563861214407
+   },
+   {
+    "degisken": "session_length_in_minutes",
+    "IQR_aykiri_orani": 0.078715,
+    "z3_aykiri_orani": 0.023571,
+    "sahte|aykiri": 0.01449533125833704,
+    "sahte|normal": 0.010736780271302229
+   },
+   {
+    "degisken": "zip_count_4w",
+    "IQR_aykiri_orani": 0.059871,
+    "z3_aykiri_orani": 0.016247,
+    "sahte|aykiri": 0.011608291159325884,
+    "sahte|normal": 0.01099210852978687
+   },
+   {
+    "degisken": "current_address_months_count",
+    "IQR_aykiri_orani": 0.041493,
+    "z3_aykiri_orani": 0.021175,
+    "sahte|aykiri": 0.013616754633311643,
+    "sahte|normal": 0.010950974217529313
+   },
+   {
+    "degisken": "prev_address_months_count",
+    "IQR_aykiri_orani": 0.026557,
+    "z3_aykiri_orani": 0.008617,
+    "sahte|aykiri": 0.005987122039386979,
+    "sahte|normal": 0.0028250864606963683
+   },
+   {
+    "degisken": "intended_balcon_amount",
+    "IQR_aykiri_orani": 0.018369,
+    "z3_aykiri_orani": 0.002016,
+    "sahte|aykiri": 0.009799118079372856,
+    "sahte|normal": 0.004608796025227094
+   },
+   {
+    "degisken": "date_of_birth_distinct_emails_4w",
+    "IQR_aykiri_orani": 0.009734,
+    "z3_aykiri_orani": 0.006258,
+    "sahte|aykiri": 0.00606122868296692,
+    "sahte|normal": 0.011077831612920164
+   },
+   {
+    "degisken": "velocity_6h",
+    "IQR_aykiri_orani": 0.009005,
+    "z3_aykiri_orani": 0.004341,
+    "sahte|aykiri": 0.00688506385341477,
+    "sahte|normal": 0.011066655230349295
+   },
+   {
+    "degisken": "credit_risk_score",
+    "IQR_aykiri_orani": 0.008729,
+    "z3_aykiri_orani": 0.003471,
+    "sahte|aykiri": 0.040554473593767904,
+    "sahte|normal": 0.010769002623904058
+   },
+   {
+    "degisken": "velocity_24h",
+    "IQR_aykiri_orani": 0.002917,
+    "z3_aykiri_orani": 0.000539,
+    "sahte|aykiri": 0.0034281796366129585,
+    "sahte|normal": 0.011051236456744324
+   },
+   {
+    "degisken": "customer_age",
+    "IQR_aykiri_orani": 0.001373,
+    "z3_aykiri_orani": 0.00789,
+    "sahte|aykiri": 0.049526584122359794,
+    "sahte|normal": 0.010976070144308136
+   },
+   {
+    "degisken": "income",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0,
+    "sahte|aykiri": NaN,
+    "sahte|normal": 0.011029
+   },
+   {
+    "degisken": "name_email_similarity",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0,
+    "sahte|aykiri": NaN,
+    "sahte|normal": 0.011029
+   },
+   {
+    "degisken": "velocity_4w",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0,
+    "sahte|aykiri": NaN,
+    "sahte|normal": 0.011029
+   },
+   {
+    "degisken": "bank_months_count",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0,
+    "sahte|aykiri": NaN,
+    "sahte|normal": 0.009230068398169797
+   }
+  ],
+  "isolation_forest": {
+   "roc_auc": 0.4903210199546284,
+   "pr_auc": 0.011501201807160993,
+   "recall_5fpr": 0.0517363571934798
+  },
+  "kirpma": [
+   {
+    "index": "Kırpmasız",
+    "pr_auc": 0.1541899840886706,
+    "roc_auc": 0.8825884950465047,
+    "recall_5fpr": 0.5095676824946846,
+    "iterasyon": 32.0
+   },
+   {
+    "index": "Kırpma %0,5–%99,5",
+    "pr_auc": 0.15375195040628073,
+    "roc_auc": 0.8825536277844462,
+    "recall_5fpr": 0.513111268603827,
+    "iterasyon": 32.0
+   }
+  ],
+  "carpiklik": [
+   {
+    "index": "prev_address_months_count",
+    "carpiklik_ham": 2.3529883210478904,
+    "carpiklik_log1p": 0.3400286261252767
+   },
+   {
+    "index": "current_address_months_count",
+    "carpiklik_ham": 1.3842527552189945,
+    "carpiklik_log1p": -0.6007171191229952
+   },
+   {
+    "index": "days_since_request",
+    "carpiklik_ham": 9.278954590837497,
+    "carpiklik_log1p": 3.8337030462228454
+   },
+   {
+    "index": "intended_balcon_amount",
+    "carpiklik_ham": 1.3017213245401074,
+    "carpiklik_log1p": -1.170614400263723
+   },
+   {
+    "index": "zip_count_4w",
+    "carpiklik_ham": 1.456656636589211,
+    "carpiklik_log1p": -0.3525075666405112
+   },
+   {
+    "index": "bank_branch_count_8w",
+    "carpiklik_ham": 2.747160811897112,
+    "carpiklik_log1p": 0.921932408446174
+   },
+   {
+    "index": "proposed_credit_limit",
+    "carpiklik_ham": 1.301409976901941,
+    "carpiklik_log1p": 0.8630227895665019
+   },
+   {
+    "index": "session_length_in_minutes",
+    "carpiklik_ham": 3.308576282636923,
+    "carpiklik_log1p": 0.48640046505806567
+   }
+  ],
+  "olcekleme": [
+   {
+    "index": "Ölçeksiz (log yok)",
+    "pr_auc": 0.11990936293880851,
+    "roc_auc": 0.8476063711750055,
+    "recall_5fpr": 0.45570517363571933,
+    "iterasyon": 2000.0
+   },
+   {
+    "index": "Min-max",
+    "pr_auc": 0.15384909041892794,
+    "roc_auc": 0.8817615681292957,
+    "recall_5fpr": 0.5053153791637137,
+    "iterasyon": 27.0
+   },
+   {
+    "index": "z-skoru, log yok",
+    "pr_auc": 0.15448703584530596,
+    "roc_auc": 0.8818044234263955,
+    "recall_5fpr": 0.5024805102763997,
+    "iterasyon": 30.0
+   },
+   {
+    "index": "log1p + z-skoru",
+    "pr_auc": 0.15375195040628073,
+    "roc_auc": 0.8825536277844462,
+    "recall_5fpr": 0.513111268603827,
+    "iterasyon": 32.0
+   }
+  ],
+  "kodlama": [
+   {
+    "index": "Etiket kodlama (sıra varsayar)",
+    "pr_auc": 0.14286199890154447,
+    "roc_auc": 0.871820293229767,
+    "recall_5fpr": 0.49326718639262934,
+    "iterasyon": 26.0
+   },
+   {
+    "index": "One-hot (seyrek düzeyler birleşik)",
+    "pr_auc": 0.15375195040628073,
+    "roc_auc": 0.8825536277844462,
+    "recall_5fpr": 0.513111268603827,
+    "iterasyon": 32.0
+   }
+  ],
+  "ohe_sutun_sayisi": 56,
+  "kutulama": {
+   "name_email_similarity": [
+    0.0205,
+    0.01862,
+    0.0135,
+    0.01089,
+    0.00708,
+    0.00695,
+    0.00753,
+    0.00999,
+    0.00835,
+    0.00688
+   ],
+   "credit_risk_score": [
+    0.005445968702914037,
+    0.006808157649819933,
+    0.007072432783255228,
+    0.006337940221463658,
+    0.0061395386287692744,
+    0.006904665470886613,
+    0.010165700925078784,
+    0.012539466847847808,
+    0.015597129884871087,
+    0.0338155918996794
+   ],
+   "current_address_months_count": [
+    0.00359696056831977,
+    0.003291283808337227,
+    0.004301883640312408,
+    0.00636222804641601,
+    0.010410807604593845,
+    0.01687075699928595,
+    0.01915855696451391,
+    0.019631601991670824,
+    0.013909032310047538,
+    0.013882153249272552
+   ],
+   "days_since_request": [
+    0.01358,
+    0.0132,
+    0.01228,
+    0.01135,
+    0.01191,
+    0.01096,
+    0.00984,
+    0.00848,
+    0.00621,
+    0.01248
+   ]
+  },
+  "ozellik_sira": [
+   {
+    "index": 0,
+    "ozgun": "housing_status",
+    "turkce_ad": "Konut durumu",
+    "MI": 3.0,
+    "ANOVA_F": 1.0,
+    "ki_kare": 1.0,
+    "L1_katsayi": 1.0,
+    "RFE_sira": 1.0,
+    "LightGBM_gain": 1.0,
+    "uzlasi_sira": 1.3333333333333333
+   },
+   {
+    "index": 1,
+    "ozgun": "device_os",
+    "turkce_ad": "Cihaz işletim sistemi",
+    "MI": 10.0,
+    "ANOVA_F": 2.0,
+    "ki_kare": 3.0,
+    "L1_katsayi": 3.0,
+    "RFE_sira": 3.0,
+    "LightGBM_gain": 5.0,
+    "uzlasi_sira": 4.333333333333333
+   },
+   {
+    "index": 2,
+    "ozgun": "credit_risk_score",
+    "turkce_ad": "Kredi risk skoru",
+    "MI": 7.0,
+    "ANOVA_F": 3.0,
+    "ki_kare": 5.0,
+    "L1_katsayi": 2.0,
+    "RFE_sira": 15.5,
+    "LightGBM_gain": 2.0,
+    "uzlasi_sira": 5.75
+   },
+   {
+    "index": 3,
+    "ozgun": "customer_age",
+    "turkce_ad": "Yaş (onluk)",
+    "MI": 2.0,
+    "ANOVA_F": 4.0,
+    "ki_kare": 4.0,
+    "L1_katsayi": 4.0,
+    "RFE_sira": 15.5,
+    "LightGBM_gain": 21.0,
+    "uzlasi_sira": 8.416666666666666
+   },
+   {
+    "index": 4,
+    "ozgun": "income",
+    "turkce_ad": "Gelir (desil)",
+    "MI": 4.0,
+    "ANOVA_F": 9.0,
+    "ki_kare": 6.0,
+    "L1_katsayi": 8.0,
+    "RFE_sira": 18.5,
+    "LightGBM_gain": 16.0,
+    "uzlasi_sira": 10.25
+   },
+   {
+    "index": 5,
+    "ozgun": "name_email_similarity",
+    "turkce_ad": "E-posta–isim benzerliği",
+    "MI": 15.0,
+    "ANOVA_F": 13.0,
+    "ki_kare": 15.0,
+    "L1_katsayi": 7.0,
+    "RFE_sira": 13.5,
+    "LightGBM_gain": 4.0,
+    "uzlasi_sira": 11.25
+   },
+   {
+    "index": 6,
+    "ozgun": "current_address_months_count",
+    "turkce_ad": "Mevcut adreste süre (ay)",
+    "MI": 9.0,
+    "ANOVA_F": 8.0,
+    "ki_kare": 12.0,
+    "L1_katsayi": 5.0,
+    "RFE_sira": 33.5,
+    "LightGBM_gain": 3.0,
+    "uzlasi_sira": 11.75
+   },
+   {
+    "index": 7,
+    "ozgun": "keep_alive_session",
+    "turkce_ad": "Oturumu açık tut",
+    "MI": 13.0,
+    "ANOVA_F": 6.0,
+    "ki_kare": 7.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 6.5,
+    "LightGBM_gain": 17.0,
+    "uzlasi_sira": 12.0
+   },
+   {
+    "index": 8,
+    "ozgun": "proposed_credit_limit",
+    "turkce_ad": "Önerilen kredi limiti",
+    "MI": 1.0,
+    "ANOVA_F": 5.0,
+    "ki_kare": 2.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 30.0,
+    "LightGBM_gain": 20.0,
+    "uzlasi_sira": 13.416666666666666
+   },
+   {
+    "index": 9,
+    "ozgun": "has_other_cards",
+    "turkce_ad": "Başka kartı var",
+    "MI": 19.0,
+    "ANOVA_F": 12.0,
+    "ki_kare": 9.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 5.0,
+    "LightGBM_gain": 15.0,
+    "uzlasi_sira": 13.75
+   },
+   {
+    "index": 10,
+    "ozgun": "prev_address_months_count_eksik",
+    "turkce_ad": "Önceki adreste süre (ay) eksik",
+    "MI": 12.0,
+    "ANOVA_F": 7.0,
+    "ki_kare": 11.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 4.0,
+    "LightGBM_gain": 26.0,
+    "uzlasi_sira": 13.75
+   },
+   {
+    "index": 11,
+    "ozgun": "device_distinct_emails_8w",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf)",
+    "MI": 6.0,
+    "ANOVA_F": 11.0,
+    "ki_kare": 20.0,
+    "L1_katsayi": 6.0,
+    "RFE_sira": 22.5,
+    "LightGBM_gain": 22.0,
+    "uzlasi_sira": 14.583333333333334
+   },
+   {
+    "index": 12,
+    "ozgun": "date_of_birth_distinct_emails_4w",
+    "turkce_ad": "Aynı doğum tarihli e-posta (4 hf)",
+    "MI": 11.0,
+    "ANOVA_F": 10.0,
+    "ki_kare": 8.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 26.5,
+    "LightGBM_gain": 11.0,
+    "uzlasi_sira": 14.833333333333334
+   },
+   {
+    "index": 13,
+    "ozgun": "bank_branch_count_8w",
+    "turkce_ad": "Şubedeki başvuru (8 hf)",
+    "MI": 14.0,
+    "ANOVA_F": 18.0,
+    "ki_kare": 17.0,
+    "L1_katsayi": 9.0,
+    "RFE_sira": 26.5,
+    "LightGBM_gain": 13.0,
+    "uzlasi_sira": 16.25
+   },
+   {
+    "index": 14,
+    "ozgun": "phone_home_valid",
+    "turkce_ad": "Ev telefonu geçerli",
+    "MI": 21.0,
+    "ANOVA_F": 15.0,
+    "ki_kare": 16.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 6.5,
+    "LightGBM_gain": 19.0,
+    "uzlasi_sira": 16.666666666666668
+   },
+   {
+    "index": 15,
+    "ozgun": "bank_months_count",
+    "turkce_ad": "Önceki hesap yaşı (ay)",
+    "MI": 8.0,
+    "ANOVA_F": 21.0,
+    "ki_kare": 21.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 20.5,
+    "LightGBM_gain": 10.0,
+    "uzlasi_sira": 17.166666666666668
+   },
+   {
+    "index": 16,
+    "ozgun": "payment_type",
+    "turkce_ad": "Ödeme planı türü",
+    "MI": 23.0,
+    "ANOVA_F": 14.0,
+    "ki_kare": 10.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 10.0,
+    "LightGBM_gain": 31.0,
+    "uzlasi_sira": 18.416666666666668
+   },
+   {
+    "index": 17,
+    "ozgun": "employment_status",
+    "turkce_ad": "İstihdam durumu",
+    "MI": 26.0,
+    "ANOVA_F": 19.0,
+    "ki_kare": 14.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 8.0,
+    "LightGBM_gain": 25.0,
+    "uzlasi_sira": 19.083333333333332
+   },
+   {
+    "index": 18,
+    "ozgun": "bank_months_count_eksik",
+    "turkce_ad": "Önceki hesap yaşı (ay) eksik",
+    "MI": 24.0,
+    "ANOVA_F": 17.0,
+    "ki_kare": 13.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 12.0,
+    "LightGBM_gain": 30.0,
+    "uzlasi_sira": 19.75
+   },
+   {
+    "index": 19,
+    "ozgun": "email_is_free",
+    "turkce_ad": "Ücretsiz e-posta",
+    "MI": 25.0,
+    "ANOVA_F": 20.0,
+    "ki_kare": 18.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 9.0,
+    "LightGBM_gain": 24.0,
+    "uzlasi_sira": 19.75
+   },
+   {
+    "index": 20,
+    "ozgun": "days_since_request",
+    "turkce_ad": "Başvurudan beri geçen gün",
+    "MI": 17.0,
+    "ANOVA_F": 28.0,
+    "ki_kare": 23.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 24.5,
+    "LightGBM_gain": 6.0,
+    "uzlasi_sira": 20.166666666666668
+   },
+   {
+    "index": 21,
+    "ozgun": "intended_balcon_amount_eksik",
+    "turkce_ad": "Başlangıç transfer tutarı eksik",
+    "MI": 22.0,
+    "ANOVA_F": 16.0,
+    "ki_kare": 19.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 17.0,
+    "LightGBM_gain": 29.0,
+    "uzlasi_sira": 20.916666666666668
+   },
+   {
+    "index": 22,
+    "ozgun": "prev_address_months_count",
+    "turkce_ad": "Önceki adreste süre (ay)",
+    "MI": 5.0,
+    "ANOVA_F": 29.0,
+    "ki_kare": 30.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 29.0,
+    "LightGBM_gain": 18.0,
+    "uzlasi_sira": 22.25
+   },
+   {
+    "index": 23,
+    "ozgun": "foreign_request",
+    "turkce_ad": "Yurt dışından başvuru",
+    "MI": 30.0,
+    "ANOVA_F": 24.0,
+    "ki_kare": 22.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 11.0,
+    "LightGBM_gain": 27.0,
+    "uzlasi_sira": 22.75
+   },
+   {
+    "index": 24,
+    "ozgun": "zip_count_4w",
+    "turkce_ad": "Aynı posta kodunda başvuru (4 hf)",
+    "MI": 34.5,
+    "ANOVA_F": 25.0,
+    "ki_kare": 25.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 24.5,
+    "LightGBM_gain": 8.0,
+    "uzlasi_sira": 23.25
+   },
+   {
+    "index": 25,
+    "ozgun": "velocity_24h",
+    "turkce_ad": "Başvuru hızı (24 sa)",
+    "MI": 20.0,
+    "ANOVA_F": 27.0,
+    "ki_kare": 27.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 33.5,
+    "LightGBM_gain": 12.0,
+    "uzlasi_sira": 23.666666666666668
+   },
+   {
+    "index": 26,
+    "ozgun": "session_length_in_minutes",
+    "turkce_ad": "Oturum süresi (dk)",
+    "MI": 18.0,
+    "ANOVA_F": 31.0,
+    "ki_kare": 29.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 35.0,
+    "LightGBM_gain": 9.0,
+    "uzlasi_sira": 24.083333333333332
+   },
+   {
+    "index": 27,
+    "ozgun": "velocity_4w",
+    "turkce_ad": "Başvuru hızı (4 hf)",
+    "MI": 27.0,
+    "ANOVA_F": 34.0,
+    "ki_kare": 34.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 20.5,
+    "LightGBM_gain": 7.0,
+    "uzlasi_sira": 24.166666666666668
+   },
+   {
+    "index": 28,
+    "ozgun": "velocity_6h",
+    "turkce_ad": "Başvuru hızı (6 sa)",
+    "MI": 34.5,
+    "ANOVA_F": 22.0,
+    "ki_kare": 24.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 32.0,
+    "LightGBM_gain": 14.0,
+    "uzlasi_sira": 24.833333333333332
+   },
+   {
+    "index": 29,
+    "ozgun": "intended_balcon_amount",
+    "turkce_ad": "Başlangıç transfer tutarı",
+    "MI": 16.0,
+    "ANOVA_F": 26.0,
+    "ki_kare": 31.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 31.0,
+    "LightGBM_gain": 23.0,
+    "uzlasi_sira": 24.916666666666668
+   },
+   {
+    "index": 30,
+    "ozgun": "phone_mobile_valid",
+    "turkce_ad": "Cep telefonu geçerli",
+    "MI": 28.0,
+    "ANOVA_F": 23.0,
+    "ki_kare": 28.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 22.5,
+    "LightGBM_gain": 28.0,
+    "uzlasi_sira": 25.333333333333332
+   },
+   {
+    "index": 31,
+    "ozgun": "source",
+    "turkce_ad": "Kaynak (web/uygulama)",
+    "MI": 32.0,
+    "ANOVA_F": 33.0,
+    "ki_kare": 33.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 2.0,
+    "LightGBM_gain": 32.0,
+    "uzlasi_sira": 25.75
+   },
+   {
+    "index": 32,
+    "ozgun": "current_address_months_count_eksik",
+    "turkce_ad": "Mevcut adreste süre (ay) eksik",
+    "MI": 29.0,
+    "ANOVA_F": 30.0,
+    "ki_kare": 26.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 18.5,
+    "LightGBM_gain": 34.0,
+    "uzlasi_sira": 26.666666666666668
+   },
+   {
+    "index": 33,
+    "ozgun": "session_length_in_minutes_eksik",
+    "turkce_ad": "Oturum süresi (dk) eksik",
+    "MI": 31.0,
+    "ANOVA_F": 35.0,
+    "ki_kare": 35.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 13.5,
+    "LightGBM_gain": 34.0,
+    "uzlasi_sira": 28.5
+   },
+   {
+    "index": 34,
+    "ozgun": "device_distinct_emails_8w_eksik",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf) eksik",
+    "MI": 33.0,
+    "ANOVA_F": 32.0,
+    "ki_kare": 32.0,
+    "L1_katsayi": 22.5,
+    "RFE_sira": 28.0,
+    "LightGBM_gain": 34.0,
+    "uzlasi_sira": 30.25
+   }
+  ],
+  "yontem_kor": [
+   {
+    "index": "MI",
+    "MI": 1.0,
+    "ANOVA_F": 0.7010294855765508,
+    "ki_kare": 0.648644864676325,
+    "L1_katsayi": 0.60486562127403,
+    "RFE_sira": -0.04085494685465071,
+    "LightGBM_gain": 0.47159370568571046
+   },
+   {
+    "index": "ANOVA_F",
+    "MI": 0.7010294855765508,
+    "ANOVA_F": 1.0,
+    "ki_kare": 0.9537815126050421,
+    "L1_katsayi": 0.6352649394081642,
+    "RFE_sira": 0.3461566100739909,
+    "LightGBM_gain": 0.3564023675904413
+   },
+   {
+    "index": "ki_kare",
+    "MI": 0.648644864676325,
+    "ANOVA_F": 0.9537815126050421,
+    "ki_kare": 1.0,
+    "L1_katsayi": 0.5430284804869214,
+    "RFE_sira": 0.39198382120524394,
+    "LightGBM_gain": 0.3317456000212913
+   },
+   {
+    "index": "L1_katsayi",
+    "MI": 0.60486562127403,
+    "ANOVA_F": 0.6352649394081642,
+    "ki_kare": 0.5430284804869214,
+    "L1_katsayi": 1.0,
+    "RFE_sira": 0.13050754807516193,
+    "LightGBM_gain": 0.5110894162634548
+   },
+   {
+    "index": "RFE_sira",
+    "MI": -0.04085494685465071,
+    "ANOVA_F": 0.3461566100739909,
+    "ki_kare": 0.39198382120524394,
+    "L1_katsayi": 0.13050754807516193,
+    "RFE_sira": 1.0,
+    "LightGBM_gain": -0.18826664084596617
+   },
+   {
+    "index": "LightGBM_gain",
+    "MI": 0.47159370568571046,
+    "ANOVA_F": 0.3564023675904413,
+    "ki_kare": 0.3317456000212913,
+    "L1_katsayi": 0.5110894162634548,
+    "RFE_sira": -0.18826664084596617,
+    "LightGBM_gain": 1.0
+   }
+  ],
+  "l1_sifir_olmayan": 9,
+  "l1_toplam": 56,
+  "hughes": [
+   {
+    "k": 1,
+    "LR_pr_auc": 0.030261507867480532,
+    "LGBM_pr_auc": 0.030282588634174153,
+    "LR_recall": 0.0,
+    "LGBM_recall": 0.0
+   },
+   {
+    "k": 2,
+    "LR_pr_auc": 0.048116337306154416,
+    "LGBM_pr_auc": 0.04814087098235248,
+    "LR_recall": 0.3408929836995039,
+    "LGBM_recall": 0.3408929836995039
+   },
+   {
+    "k": 3,
+    "LR_pr_auc": 0.06128340926143929,
+    "LGBM_pr_auc": 0.05369600747686341,
+    "LR_recall": 0.34514528703047487,
+    "LGBM_recall": 0.3267186392629341
+   },
+   {
+    "k": 5,
+    "LR_pr_auc": 0.06877485882447912,
+    "LGBM_pr_auc": 0.058989048326853574,
+    "LR_recall": 0.3486888731396173,
+    "LGBM_recall": 0.332388377037562
+   },
+   {
+    "k": 8,
+    "LR_pr_auc": 0.07999532047570546,
+    "LGBM_pr_auc": 0.08668674359518405,
+    "LR_recall": 0.38837703756201275,
+    "LGBM_recall": 0.38837703756201275
+   },
+   {
+    "k": 12,
+    "LR_pr_auc": 0.11498555030854982,
+    "LGBM_pr_auc": 0.13128699893031986,
+    "LR_recall": 0.4578313253012048,
+    "LGBM_recall": 0.44720056697377747
+   },
+   {
+    "k": 16,
+    "LR_pr_auc": 0.14074473168143564,
+    "LGBM_pr_auc": 0.15253110814491883,
+    "LR_recall": 0.4847625797306875,
+    "LGBM_recall": 0.5053153791637137
+   },
+   {
+    "k": 20,
+    "LR_pr_auc": 0.15228342927580601,
+    "LGBM_pr_auc": 0.15962491826786016,
+    "LR_recall": 0.5053153791637137,
+    "LGBM_recall": 0.517363571934798
+   },
+   {
+    "k": 25,
+    "LR_pr_auc": 0.15427933682280018,
+    "LGBM_pr_auc": 0.16137198756119078,
+    "LR_recall": 0.5116938341601701,
+    "LGBM_recall": 0.5152374202693125
+   },
+   {
+    "k": 35,
+    "LR_pr_auc": 0.15375195040628073,
+    "LGBM_pr_auc": 0.16471586387638862,
+    "LR_recall": 0.513111268603827,
+    "LGBM_recall": 0.5209071580439405
+   }
+  ],
+  "projeksiyon": {
+   "pca_80_icin_bilesen": 13,
+   "pca_bilesen_sayisi": 18,
+   "pc1_varyans": 0.11943443431615416,
+   "pc2_varyans": 0.08956357343485709,
+   "PC1_auc": 0.6813440529517887,
+   "PC2_auc": 0.618596751441056,
+   "LDA_auc": 0.8785117421590676,
+   "LDA_recall_5fpr": 0.4961020552799433
+  },
+  "ornekleme": [
+   {
+    "index": "Özgün",
+    "meşru": 198005,
+    "sahte": 1995,
+    "sahte_payi": 0.009975
+   },
+   {
+    "index": "Rastgele alt örnekleme 1:10",
+    "meşru": 19950,
+    "sahte": 1995,
+    "sahte_payi": 0.09090909090909091
+   },
+   {
+    "index": "SMOTE-NC 1:10",
+    "meşru": 198005,
+    "sahte": 19800,
+    "sahte_payi": 0.09090700397144234
+   }
+  ]
+ },
+ "03_modelleme": {
+  "arama": [
+   {
+    "index": 7,
+    "num_leaves": 15,
+    "min_child_samples": 1000,
+    "colsample_bytree": 0.9,
+    "subsample": 0.7,
+    "reg_lambda": 5.0,
+    "agac": 358,
+    "pr_auc": 0.1963190950358756,
+    "roc_auc": 0.8978837849933035,
+    "recall_5fpr": 0.5364989369241673,
+    "sure_sn": 21.7
+   },
+   {
+    "index": 6,
+    "num_leaves": 31,
+    "min_child_samples": 100,
+    "colsample_bytree": 0.5,
+    "subsample": 0.9,
+    "reg_lambda": 10.0,
+    "agac": 206,
+    "pr_auc": 0.19263706345235737,
+    "roc_auc": 0.8979952087657632,
+    "recall_5fpr": 0.5513819985825655,
+    "sure_sn": 23.3
+   },
+   {
+    "index": 8,
+    "num_leaves": 15,
+    "min_child_samples": 500,
+    "colsample_bytree": 0.9,
+    "subsample": 0.9,
+    "reg_lambda": 0.0,
+    "agac": 229,
+    "pr_auc": 0.19141807027764152,
+    "roc_auc": 0.8967443149352959,
+    "recall_5fpr": 0.5357902197023388,
+    "sure_sn": 16.2
+   },
+   {
+    "index": 4,
+    "num_leaves": 63,
+    "min_child_samples": 100,
+    "colsample_bytree": 0.5,
+    "subsample": 1.0,
+    "reg_lambda": 10.0,
+    "agac": 156,
+    "pr_auc": 0.19117756451099838,
+    "roc_auc": 0.8973580953523991,
+    "recall_5fpr": 0.5513819985825655,
+    "sure_sn": 21.9
+   },
+   {
+    "index": 0,
+    "num_leaves": 15,
+    "min_child_samples": 500,
+    "colsample_bytree": 0.7,
+    "subsample": 0.9,
+    "reg_lambda": 1.0,
+    "agac": 301,
+    "pr_auc": 0.1910405415857522,
+    "roc_auc": 0.8975963960486286,
+    "recall_5fpr": 0.5435861091424522,
+    "sure_sn": 15.7
+   },
+   {
+    "index": 2,
+    "num_leaves": 63,
+    "min_child_samples": 1000,
+    "colsample_bytree": 0.9,
+    "subsample": 1.0,
+    "reg_lambda": 5.0,
+    "agac": 146,
+    "pr_auc": 0.19085283403876394,
+    "roc_auc": 0.8949917316324121,
+    "recall_5fpr": 0.5308291991495393,
+    "sure_sn": 18.5
+   },
+   {
+    "index": 9,
+    "num_leaves": 127,
+    "min_child_samples": 200,
+    "colsample_bytree": 0.9,
+    "subsample": 1.0,
+    "reg_lambda": 10.0,
+    "agac": 122,
+    "pr_auc": 0.1860285084669577,
+    "roc_auc": 0.8932900397461544,
+    "recall_5fpr": 0.5343727852586818,
+    "sure_sn": 16.2
+   },
+   {
+    "index": 3,
+    "num_leaves": 127,
+    "min_child_samples": 200,
+    "colsample_bytree": 0.5,
+    "subsample": 1.0,
+    "reg_lambda": 1.0,
+    "agac": 110,
+    "pr_auc": 0.1822742470209731,
+    "roc_auc": 0.895456011375635,
+    "recall_5fpr": 0.5464209780297661,
+    "sure_sn": 18.1
+   },
+   {
+    "index": 5,
+    "num_leaves": 63,
+    "min_child_samples": 200,
+    "colsample_bytree": 0.9,
+    "subsample": 0.9,
+    "reg_lambda": 1.0,
+    "agac": 181,
+    "pr_auc": 0.18025591139165878,
+    "roc_auc": 0.8938613194892331,
+    "recall_5fpr": 0.5478384124734231,
+    "sure_sn": 17.4
+   },
+   {
+    "index": 1,
+    "num_leaves": 127,
+    "min_child_samples": 50,
+    "colsample_bytree": 0.9,
+    "subsample": 0.7,
+    "reg_lambda": 0.0,
+    "agac": 134,
+    "pr_auc": 0.16467369301493975,
+    "roc_auc": 0.8901111383910422,
+    "recall_5fpr": 0.5336640680368533,
+    "sure_sn": 17.3
+   }
+  ],
+  "en_iyi_param": {
+   "num_leaves": 15,
+   "min_child_samples": 1000,
+   "colsample_bytree": 0.9,
+   "subsample": 0.7,
+   "reg_lambda": 5.0
+  },
+  "sonuc": [
+   {
+    "index": 0,
+    "model": "LR",
+    "strateji": "yok",
+    "egitim_n": 794989,
+    "agac": NaN,
+    "dg_pr_auc": 0.15731842605591045,
+    "dg_roc_auc": 0.8838109108408346,
+    "dg_recall_5fpr": 0.5088589652728561,
+    "test_pr_auc": 0.16513259635264965,
+    "test_roc_auc": 0.8833874360246786,
+    "test_recall_5fpr": 0.5086865879082696,
+    "test_kesinlik": 0.12673130193905818,
+    "sure_sn": 20.2,
+    "anahtar": "LR|yok",
+    "roc_auc_alt": 0.8774488578077677,
+    "roc_auc_ust": 0.8901374588296352,
+    "pr_auc_alt": 0.15343229243764744,
+    "pr_auc_ust": 0.17897293546013332,
+    "recall_5fpr_alt": 0.49124334296843175,
+    "recall_5fpr_ust": 0.5257155840142691
+   },
+   {
+    "index": 1,
+    "model": "LGBM",
+    "strateji": "yok",
+    "egitim_n": 794989,
+    "agac": 358.0,
+    "dg_pr_auc": 0.1963190950358756,
+    "dg_roc_auc": 0.8978837849933035,
+    "dg_recall_5fpr": 0.5364989369241673,
+    "test_pr_auc": 0.1967535477839151,
+    "test_roc_auc": 0.8956393716331515,
+    "test_recall_5fpr": 0.5535093815149409,
+    "test_kesinlik": 0.13682040711156918,
+    "sure_sn": 33.3,
+    "anahtar": "LGBM|yok",
+    "roc_auc_alt": 0.8891824696823427,
+    "roc_auc_ust": 0.901701327343808,
+    "pr_auc_alt": 0.18080217398221404,
+    "pr_auc_ust": 0.2116827251835895,
+    "recall_5fpr_alt": 0.5357300298784589,
+    "recall_5fpr_ust": 0.5712802764750685
+   },
+   {
+    "index": 2,
+    "model": "LR",
+    "strateji": "agirlik",
+    "egitim_n": 794989,
+    "agac": NaN,
+    "dg_pr_auc": 0.15392753396338604,
+    "dg_roc_auc": 0.8838040588017473,
+    "dg_recall_5fpr": 0.513111268603827,
+    "test_pr_auc": 0.16191469796510868,
+    "test_roc_auc": 0.8836842066848375,
+    "test_recall_5fpr": 0.5020847810979847,
+    "test_kesinlik": 0.12523834286704802,
+    "sure_sn": 22.0,
+    "anahtar": "LR|agirlik",
+    "roc_auc_alt": 0.879519479461315,
+    "roc_auc_ust": 0.8896715163410387,
+    "pr_auc_alt": 0.1512255079260481,
+    "pr_auc_ust": 0.17336489430528107,
+    "recall_5fpr_alt": 0.489845104962778,
+    "recall_5fpr_ust": 0.5180609335069878
+   },
+   {
+    "index": 3,
+    "model": "LGBM",
+    "strateji": "agirlik",
+    "egitim_n": 794989,
+    "agac": 294.0,
+    "dg_pr_auc": 0.1909241147482942,
+    "dg_roc_auc": 0.8946688322956942,
+    "dg_recall_5fpr": 0.5400425230333097,
+    "test_pr_auc": 0.19274842564258557,
+    "test_roc_auc": 0.890810910602978,
+    "test_recall_5fpr": 0.5354412786657401,
+    "test_kesinlik": 0.13244520842286206,
+    "sure_sn": 27.6,
+    "anahtar": "LGBM|agirlik",
+    "roc_auc_alt": 0.8854982613177803,
+    "roc_auc_ust": 0.8967221306715644,
+    "pr_auc_alt": 0.17747945769954648,
+    "pr_auc_ust": 0.20529465557367532,
+    "recall_5fpr_alt": 0.5205851383785265,
+    "recall_5fpr_ust": 0.5486944012793891
+   },
+   {
+    "index": 4,
+    "model": "LR",
+    "strateji": "smote",
+    "egitim_n": 865521,
+    "agac": NaN,
+    "dg_pr_auc": 0.11973698191823946,
+    "dg_roc_auc": 0.8608995313638025,
+    "dg_recall_5fpr": 0.4457831325301205,
+    "test_pr_auc": 0.12963491395648824,
+    "test_roc_auc": 0.8577381812957854,
+    "test_recall_5fpr": 0.45205003474635164,
+    "test_kesinlik": 0.11454481422785702,
+    "sure_sn": 24.8,
+    "anahtar": "LR|smote",
+    "roc_auc_alt": 0.8516002901689413,
+    "roc_auc_ust": 0.8643406551568827,
+    "pr_auc_alt": 0.12352083807712476,
+    "pr_auc_ust": 0.13997216798412665,
+    "recall_5fpr_alt": 0.4404579073022627,
+    "recall_5fpr_ust": 0.4748925552743422
+   },
+   {
+    "index": 5,
+    "model": "LGBM",
+    "strateji": "smote",
+    "egitim_n": 865521,
+    "agac": 715.0,
+    "dg_pr_auc": 0.13354341445777743,
+    "dg_roc_auc": 0.8518818752699043,
+    "dg_recall_5fpr": 0.4592487597448618,
+    "test_pr_auc": 0.1233076697803061,
+    "test_roc_auc": 0.8401992369172903,
+    "test_recall_5fpr": 0.448227936066713,
+    "test_kesinlik": 0.11328708175990164,
+    "sure_sn": 64.5,
+    "anahtar": "LGBM|smote",
+    "roc_auc_alt": 0.8325325960735614,
+    "roc_auc_ust": 0.8488569826179555,
+    "pr_auc_alt": 0.11472716409912516,
+    "pr_auc_ust": 0.1346905628487383,
+    "recall_5fpr_alt": 0.4347079576337293,
+    "recall_5fpr_ust": 0.4685211178933331
+   },
+   {
+    "index": 6,
+    "model": "LR",
+    "strateji": "alt",
+    "egitim_n": 89661,
+    "agac": NaN,
+    "dg_pr_auc": 0.15628566212981906,
+    "dg_roc_auc": 0.8840599403877407,
+    "dg_recall_5fpr": 0.5116938341601701,
+    "test_pr_auc": 0.16432515467198916,
+    "test_roc_auc": 0.8839226934527833,
+    "test_recall_5fpr": 0.5083391243919388,
+    "test_kesinlik": 0.12648050488458545,
+    "sure_sn": 3.2,
+    "anahtar": "LR|alt",
+    "roc_auc_alt": 0.8794774504157615,
+    "roc_auc_ust": 0.889900146421534,
+    "pr_auc_alt": 0.15381925445974295,
+    "pr_auc_ust": 0.176122997141085,
+    "recall_5fpr_alt": 0.49765923846914334,
+    "recall_5fpr_ust": 0.5229143111550557
+   },
+   {
+    "index": 7,
+    "model": "LGBM",
+    "strateji": "alt",
+    "egitim_n": 89661,
+    "agac": 308.0,
+    "dg_pr_auc": 0.19548635657906152,
+    "dg_roc_auc": 0.8991258252680026,
+    "dg_recall_5fpr": 0.5457122608079377,
+    "test_pr_auc": 0.19803076941475156,
+    "test_roc_auc": 0.8960856166001409,
+    "test_recall_5fpr": 0.5548992355802641,
+    "test_kesinlik": 0.13654240766073872,
+    "sure_sn": 11.0,
+    "anahtar": "LGBM|alt",
+    "roc_auc_alt": 0.8912665408218895,
+    "roc_auc_ust": 0.9022552439388503,
+    "pr_auc_alt": 0.18370765415951418,
+    "pr_auc_ust": 0.2106278954802328,
+    "recall_5fpr_alt": 0.5411017842162024,
+    "recall_5fpr_ust": 0.5731613596494993
+   }
+  ],
+  "ana": "LGBM|yok",
+  "lr_ref": "LR|yok",
+  "fark_ana_lr": {
+   "fark": 0.044822793606671296,
+   "alt": 0.032148207669540414,
+   "ust": 0.05744358431959926
+  },
+  "is_etkisi": {
+   "test_basvuru": 205011,
+   "test_sahte": 2878,
+   "test_mesru": 202133,
+   "isaretlenen": 11643,
+   "yakalanan_sahte": 1593,
+   "kacirilan_sahte": 1285,
+   "yanlis_alarm": 10050,
+   "kesinlik": 0.13682040711156918,
+   "duyarlilik": 0.5535093815149409,
+   "fpr": 0.04971973898373843,
+   "isaretlenen_oran": 0.056792074571608356,
+   "her_k_alarmda_bir_sahte": 7.308851224105462,
+   "lift": 9.746243392060427,
+   "recall_at_5pct_alert": 0.5271021542738012,
+   "recall_at_1pct_alert": 0.21612230715774844,
+   "recall_at_10pct_alert": 0.6768589298123697,
+   "lr_duyarlilik": 0.5086865879082696,
+   "lr_pr_auc": 0.16513259635264965
+  },
+  "ana_test": {
+   "n": 205011,
+   "sahte_orani": 0.014038271117159567,
+   "roc_auc": 0.8956393716331515,
+   "pr_auc": 0.1967535477839151,
+   "recall_5fpr": 0.5535093815149409,
+   "fpr": 0.04971973898373843,
+   "kesinlik": 0.13682040711156918,
+   "isaretlenen_oran": 0.056792074571608356,
+   "esik": 0.041992843143771844,
+   "tp": 1593,
+   "fp": 10050
+  },
+  "lr_test": {
+   "n": 205011,
+   "sahte_orani": 0.014038271117159567,
+   "roc_auc": 0.8833874360246786,
+   "pr_auc": 0.16513259635264965,
+   "recall_5fpr": 0.5086865879082696,
+   "fpr": 0.049907734016711766,
+   "kesinlik": 0.12673130193905818,
+   "isaretlenen_oran": 0.05634819595046119,
+   "esik": 0.03405796560176912,
+   "tp": 1464,
+   "fp": 10088
+  }
+ },
+ "04_rq1": {
+  "shap": [
+   {
+    "index": 0,
+    "ozellik": "device_os",
+    "turkce_ad": "Cihaz işletim sistemi",
+    "ortalama_abs_shap": 0.3987294384731435,
+    "pay": 0.08904948535999337,
+    "yon": "en riskli düzey: windows, en güvenli: linux"
+   },
+   {
+    "index": 1,
+    "ozellik": "phone_home_valid",
+    "turkce_ad": "Ev telefonu geçerli",
+    "ortalama_abs_shap": 0.3546710272016417,
+    "pay": 0.07920978336926505,
+    "yon": "yüksek değer riski azaltır (ρ=-0.86)"
+   },
+   {
+    "index": 2,
+    "ozellik": "prev_address_months_count",
+    "turkce_ad": "Önceki adreste süre (ay)",
+    "ortalama_abs_shap": 0.3217961107881348,
+    "pay": 0.07186772606071555,
+    "yon": "yüksek değer riski artırır (ρ=+0.30)"
+   },
+   {
+    "index": 3,
+    "ozellik": "housing_status",
+    "turkce_ad": "Konut durumu",
+    "ortalama_abs_shap": 0.3122030813476156,
+    "pay": 0.06972528496584003,
+    "yon": "en riskli düzey: BA, en güvenli: BE"
+   },
+   {
+    "index": 4,
+    "ozellik": "name_email_similarity",
+    "turkce_ad": "E-posta–isim benzerliği",
+    "ortalama_abs_shap": 0.26099010579501747,
+    "pay": 0.058287731886799046,
+    "yon": "yüksek değer riski azaltır (ρ=-0.86)"
+   },
+   {
+    "index": 5,
+    "ozellik": "has_other_cards",
+    "turkce_ad": "Başka kartı var",
+    "ortalama_abs_shap": 0.2558494817923752,
+    "pay": 0.05713966034330464,
+    "yon": "yüksek değer riski azaltır (ρ=-0.71)"
+   },
+   {
+    "index": 6,
+    "ozellik": "current_address_months_count",
+    "turkce_ad": "Mevcut adreste süre (ay)",
+    "ortalama_abs_shap": 0.2526600276143558,
+    "pay": 0.05642734962398703,
+    "yon": "yüksek değer riski artırır (ρ=+0.68)"
+   },
+   {
+    "index": 7,
+    "ozellik": "keep_alive_session",
+    "turkce_ad": "Oturumu açık tut",
+    "ortalama_abs_shap": 0.25118508879405027,
+    "pay": 0.05609794695086454,
+    "yon": "yüksek değer riski azaltır (ρ=-0.84)"
+   },
+   {
+    "index": 8,
+    "ozellik": "income",
+    "turkce_ad": "Gelir (desil)",
+    "ortalama_abs_shap": 0.23562485362380622,
+    "pay": 0.052622831245094974,
+    "yon": "yüksek değer riski artırır (ρ=+0.97)"
+   },
+   {
+    "index": 9,
+    "ozellik": "email_is_free",
+    "turkce_ad": "Ücretsiz e-posta",
+    "ortalama_abs_shap": 0.2124140183459821,
+    "pay": 0.04743908322744005,
+    "yon": "yüksek değer riski artırır (ρ=+0.87)"
+   },
+   {
+    "index": 10,
+    "ozellik": "velocity_4w",
+    "turkce_ad": "Başvuru hızı (4 hf)",
+    "ortalama_abs_shap": 0.18876010523916323,
+    "pay": 0.04215638126046679,
+    "yon": "yüksek değer riski azaltır (ρ=-0.45)"
+   },
+   {
+    "index": 11,
+    "ozellik": "intended_balcon_amount",
+    "turkce_ad": "Başlangıç transfer tutarı",
+    "ortalama_abs_shap": 0.15209586992750615,
+    "pay": 0.033968043579348545,
+    "yon": "yüksek değer riski azaltır (ρ=-0.10)"
+   },
+   {
+    "index": 12,
+    "ozellik": "employment_status",
+    "turkce_ad": "İstihdam durumu",
+    "ortalama_abs_shap": 0.14498401447232917,
+    "pay": 0.0323797307859333,
+    "yon": "en riskli düzey: CC, en güvenli: CF"
+   },
+   {
+    "index": 13,
+    "ozellik": "bank_branch_count_8w",
+    "turkce_ad": "Şubedeki başvuru (8 hf)",
+    "ortalama_abs_shap": 0.12542957000508256,
+    "pay": 0.028012575897704083,
+    "yon": "yüksek değer riski azaltır (ρ=-0.77)"
+   },
+   {
+    "index": 14,
+    "ozellik": "credit_risk_score",
+    "turkce_ad": "Kredi risk skoru",
+    "ortalama_abs_shap": 0.12139827290730441,
+    "pay": 0.027112253781371158,
+    "yon": "yüksek değer riski artırır (ρ=+0.68)"
+   },
+   {
+    "index": 15,
+    "ozellik": "bank_months_count",
+    "turkce_ad": "Önceki hesap yaşı (ay)",
+    "ortalama_abs_shap": 0.11537679823669357,
+    "pay": 0.025767459119157503,
+    "yon": "yüksek değer riski artırır (ρ=+0.92)"
+   },
+   {
+    "index": 16,
+    "ozellik": "zip_count_4w",
+    "turkce_ad": "Aynı posta kodunda başvuru (4 hf)",
+    "ortalama_abs_shap": 0.1086146067273383,
+    "pay": 0.02425723786205721,
+    "yon": "yüksek değer riski artırır (ρ=+0.74)"
+   },
+   {
+    "index": 17,
+    "ozellik": "days_since_request",
+    "turkce_ad": "Başvurudan beri geçen gün",
+    "ortalama_abs_shap": 0.10105105240377986,
+    "pay": 0.0225680457557899,
+    "yon": "yüksek değer riski azaltır (ρ=-0.65)"
+   },
+   {
+    "index": 18,
+    "ozellik": "velocity_24h",
+    "turkce_ad": "Başvuru hızı (24 sa)",
+    "ortalama_abs_shap": 0.09817134465157223,
+    "pay": 0.021924911668918245,
+    "yon": "yüksek değer riski azaltır (ρ=-0.36)"
+   },
+   {
+    "index": 19,
+    "ozellik": "customer_age",
+    "turkce_ad": "Yaş (onluk)",
+    "ortalama_abs_shap": 0.09705479160483632,
+    "pay": 0.02167554840502254,
+    "yon": "yüksek değer riski artırır (ρ=+0.77)"
+   },
+   {
+    "index": 20,
+    "ozellik": "date_of_birth_distinct_emails_4w",
+    "turkce_ad": "Aynı doğum tarihli e-posta (4 hf)",
+    "ortalama_abs_shap": 0.0854929927160479,
+    "pay": 0.019093415907294513,
+    "yon": "yüksek değer riski azaltır (ρ=-0.78)"
+   },
+   {
+    "index": 21,
+    "ozellik": "session_length_in_minutes",
+    "turkce_ad": "Oturum süresi (dk)",
+    "ortalama_abs_shap": 0.07018167760947261,
+    "pay": 0.015673892293371388,
+    "yon": "yüksek değer riski azaltır (ρ=-0.32)"
+   },
+   {
+    "index": 22,
+    "ozellik": "proposed_credit_limit",
+    "turkce_ad": "Önerilen kredi limiti",
+    "ortalama_abs_shap": 0.055409457563343686,
+    "pay": 0.012374766455636281,
+    "yon": "yüksek değer riski azaltır (ρ=-0.15)"
+   },
+   {
+    "index": 23,
+    "ozellik": "device_distinct_emails_8w",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf)",
+    "ortalama_abs_shap": 0.043738740225824274,
+    "pay": 0.009768308862066711,
+    "yon": "yüksek değer riski artırır (ρ=+0.11)"
+   },
+   {
+    "index": 24,
+    "ozellik": "velocity_6h",
+    "turkce_ad": "Başvuru hızı (6 sa)",
+    "ortalama_abs_shap": 0.04264260013029575,
+    "pay": 0.009523504486039072,
+    "yon": "yüksek değer riski azaltır (ρ=-0.78)"
+   },
+   {
+    "index": 25,
+    "ozellik": "phone_mobile_valid",
+    "turkce_ad": "Cep telefonu geçerli",
+    "ortalama_abs_shap": 0.026131458594382248,
+    "pay": 0.005836019904741621,
+    "yon": "yüksek değer riski azaltır (ρ=-0.51)"
+   },
+   {
+    "index": 26,
+    "ozellik": "foreign_request",
+    "turkce_ad": "Yurt dışından başvuru",
+    "ortalama_abs_shap": 0.01969700566253319,
+    "pay": 0.004398993523272542,
+    "yon": "yüksek değer riski artırır (ρ=+0.26)"
+   },
+   {
+    "index": 27,
+    "ozellik": "payment_type",
+    "turkce_ad": "Ödeme planı türü",
+    "ortalama_abs_shap": 0.013144275845730831,
+    "pay": 0.002935551997299945,
+    "yon": "en riskli düzey: AC, en güvenli: AE"
+   },
+   {
+    "index": 28,
+    "ozellik": "prev_address_months_count_eksik",
+    "turkce_ad": "Önceki adreste süre (ay) eksik",
+    "ortalama_abs_shap": 0.01069961188882246,
+    "pay": 0.0023895775940192643,
+    "yon": "yüksek değer riski artırır (ρ=+0.79)"
+   },
+   {
+    "index": 29,
+    "ozellik": "intended_balcon_amount_eksik",
+    "turkce_ad": "Başlangıç transfer tutarı eksik",
+    "ortalama_abs_shap": 0.0012877186903651678,
+    "pay": 0.0002875902193341225,
+    "yon": "yüksek değer riski artırır (ρ=+0.66)"
+   },
+   {
+    "index": 30,
+    "ozellik": "bank_months_count_eksik",
+    "turkce_ad": "Önceki hesap yaşı (ay) eksik",
+    "ortalama_abs_shap": 0.0001312282263527969,
+    "pay": 2.930760785100241e-05,
+    "yon": "yüksek değer riski artırır (ρ=+0.78)"
+   },
+   {
+    "index": 31,
+    "ozellik": "current_address_months_count_eksik",
+    "turkce_ad": "Mevcut adreste süre (ay) eksik",
+    "ortalama_abs_shap": 0.0,
+    "pay": 0.0,
+    "yon": "doğrusal olmayan / zayıf yön (ρ=+nan)"
+   },
+   {
+    "index": 32,
+    "ozellik": "source",
+    "turkce_ad": "Kaynak (web/uygulama)",
+    "ortalama_abs_shap": 0.0,
+    "pay": 0.0,
+    "yon": "en riskli düzey: TELEAPP, en güvenli: INTERNET"
+   },
+   {
+    "index": 33,
+    "ozellik": "session_length_in_minutes_eksik",
+    "turkce_ad": "Oturum süresi (dk) eksik",
+    "ortalama_abs_shap": 0.0,
+    "pay": 0.0,
+    "yon": "doğrusal olmayan / zayıf yön (ρ=+nan)"
+   },
+   {
+    "index": 34,
+    "ozellik": "device_distinct_emails_8w_eksik",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf) eksik",
+    "ortalama_abs_shap": 0.0,
+    "pay": 0.0,
+    "yon": "doğrusal olmayan / zayıf yön (ρ=+nan)"
+   }
+  ],
+  "aile_payi": {
+   "Finansal profil": 0.24461719513433144,
+   "Konut ve adres": 0.20040993824456188,
+   "Kimlik ve iletişim tutarlılığı": 0.19077261838824575,
+   "Cihaz ve oturum": 0.17498862698956855,
+   "Başvuru hızı ve yoğunluğu": 0.16753607283826985,
+   "Yaş": 0.02167554840502254
+  },
+  "permutasyon": {
+   "housing_status": 0.0478292725283112,
+   "device_os": 0.04629309759410343,
+   "phone_home_valid": 0.033776918473898694,
+   "keep_alive_session": 0.025947253241397256,
+   "has_other_cards": 0.023805802898579836,
+   "name_email_similarity": 0.02232107403979844,
+   "email_is_free": 0.020106615833841907,
+   "income": 0.018475613327915374,
+   "prev_address_months_count": 0.01623501238770365,
+   "proposed_credit_limit": 0.015259170477038897,
+   "current_address_months_count": 0.013380121632783579,
+   "employment_status": 0.01185586446147118,
+   "date_of_birth_distinct_emails_4w": 0.010924324448996955,
+   "customer_age": 0.01065234154005773,
+   "credit_risk_score": 0.009884557167858419,
+   "bank_branch_count_8w": 0.008640282634336915,
+   "device_distinct_emails_8w": 0.008586291015874076,
+   "bank_months_count": 0.007467742972803264,
+   "velocity_4w": 0.007402532892175777,
+   "intended_balcon_amount": 0.005620291016975559,
+   "zip_count_4w": 0.004571750571873608,
+   "session_length_in_minutes": 0.0038977381333438013,
+   "days_since_request": 0.0029400411477925235,
+   "velocity_6h": 0.002611582200266499,
+   "foreign_request": 0.0025796398916521543,
+   "velocity_24h": 0.0010592581427272818,
+   "phone_mobile_valid": 0.0008516835343200432,
+   "payment_type": 0.0002562703147811207,
+   "bank_months_count_eksik": 2.7386385289078032e-06,
+   "current_address_months_count_eksik": 0.0,
+   "source": 0.0,
+   "device_distinct_emails_8w_eksik": 0.0,
+   "session_length_in_minutes_eksik": 0.0,
+   "prev_address_months_count_eksik": -0.0001863058549370633,
+   "intended_balcon_amount_eksik": -0.00029959891647362197
+  },
+  "perm_taban_ap": 0.21378055089265802,
+  "yontem_uyum": [
+   {
+    "index": "SHAP",
+    "SHAP": 1.0,
+    "Permütasyon": 0.900140252454418,
+    "LightGBM kazancı": 0.8785413744740533,
+    "LR |β|": 0.19677650241599629,
+    "Karşılıklı bilgi": 0.4842666882405472
+   },
+   {
+    "index": "Permütasyon",
+    "SHAP": 0.900140252454418,
+    "Permütasyon": 1.0,
+    "LightGBM kazancı": 0.9200561009817672,
+    "LR |β|": 0.25255787560799525,
+    "Karşılıklı bilgi": 0.5763544492171143
+   },
+   {
+    "index": "LightGBM kazancı",
+    "SHAP": 0.8785413744740533,
+    "Permütasyon": 0.9200561009817672,
+    "LightGBM kazancı": 1.0,
+    "LR |β|": 0.16762442798399685,
+    "Karşılıklı bilgi": 0.722825849857164
+   },
+   {
+    "index": "LR |β|",
+    "SHAP": 0.19677650241599629,
+    "Permütasyon": 0.25255787560799525,
+    "LightGBM kazancı": 0.16762442798399685,
+    "LR |β|": 1.0,
+    "Karşılıklı bilgi": 0.05952797829571111
+   },
+   {
+    "index": "Karşılıklı bilgi",
+    "SHAP": 0.4842666882405472,
+    "Permütasyon": 0.5763544492171143,
+    "LightGBM kazancı": 0.722825849857164,
+    "LR |β|": 0.05952797829571111,
+    "Karşılıklı bilgi": 1.0
+   }
+  ],
+  "ilk10_shap": [
+   "device_os",
+   "phone_home_valid",
+   "prev_address_months_count",
+   "housing_status",
+   "name_email_similarity",
+   "has_other_cards",
+   "current_address_months_count",
+   "keep_alive_session",
+   "income",
+   "email_is_free"
+  ],
+  "ortak_ilk10": [
+   "device_os",
+   "housing_status"
+  ]
+ },
+ "05_rq2": {
+  "psi": [
+   {
+    "index": 0,
+    "ozellik": "velocity_4w",
+    "turkce_ad": "Başvuru hızı (4 hf)",
+    "ay 6": 2.685536631339521,
+    "ay 7": 3.6889436499756854,
+    "max": 3.6889436499756854
+   },
+   {
+    "index": 1,
+    "ozellik": "velocity_24h",
+    "turkce_ad": "Başvuru hızı (24 sa)",
+    "ay 6": 1.280393918833001,
+    "ay 7": 2.3174329643962404,
+    "max": 2.3174329643962404
+   },
+   {
+    "index": 2,
+    "ozellik": "velocity_6h",
+    "turkce_ad": "Başvuru hızı (6 sa)",
+    "ay 6": 0.7421437746352803,
+    "ay 7": 1.2209610970944456,
+    "max": 1.2209610970944456
+   },
+   {
+    "index": 3,
+    "ozellik": "zip_count_4w",
+    "turkce_ad": "Aynı posta kodunda başvuru (4 hf)",
+    "ay 6": 0.2305523903922898,
+    "ay 7": 0.7860168979356031,
+    "max": 0.7860168979356031
+   },
+   {
+    "index": 4,
+    "ozellik": "date_of_birth_distinct_emails_4w",
+    "turkce_ad": "Aynı doğum tarihli e-posta (4 hf)",
+    "ay 6": 0.2991526216177392,
+    "ay 7": 0.4882074871914819,
+    "max": 0.4882074871914819
+   },
+   {
+    "index": 5,
+    "ozellik": "credit_risk_score",
+    "turkce_ad": "Kredi risk skoru",
+    "ay 6": 0.2042846906606058,
+    "ay 7": 0.24394651603220915,
+    "max": 0.24394651603220915
+   },
+   {
+    "index": 6,
+    "ozellik": "prev_address_months_count",
+    "turkce_ad": "Önceki adreste süre (ay)",
+    "ay 6": 0.10270836184564587,
+    "ay 7": 0.11078827955055809,
+    "max": 0.11078827955055809
+   },
+   {
+    "index": 7,
+    "ozellik": "bank_branch_count_8w",
+    "turkce_ad": "Şubedeki başvuru (8 hf)",
+    "ay 6": 0.015934938331123846,
+    "ay 7": 0.09323607249842564,
+    "max": 0.09323607249842564
+   },
+   {
+    "index": 8,
+    "ozellik": "name_email_similarity",
+    "turkce_ad": "E-posta–isim benzerliği",
+    "ay 6": 0.09180310496573983,
+    "ay 7": 0.041273576082657415,
+    "max": 0.09180310496573983
+   },
+   {
+    "index": 9,
+    "ozellik": "current_address_months_count",
+    "turkce_ad": "Mevcut adreste süre (ay)",
+    "ay 6": 0.020736955408077382,
+    "ay 7": 0.08867383341088655,
+    "max": 0.08867383341088655
+   },
+   {
+    "index": 10,
+    "ozellik": "session_length_in_minutes",
+    "turkce_ad": "Oturum süresi (dk)",
+    "ay 6": 0.015150996998365942,
+    "ay 7": 0.08847615300382237,
+    "max": 0.08847615300382237
+   },
+   {
+    "index": 11,
+    "ozellik": "proposed_credit_limit",
+    "turkce_ad": "Önerilen kredi limiti",
+    "ay 6": 0.08370702203160173,
+    "ay 7": 0.05038094872726752,
+    "max": 0.08370702203160173
+   },
+   {
+    "index": 12,
+    "ozellik": "income",
+    "turkce_ad": "Gelir (desil)",
+    "ay 6": 0.07933182846754919,
+    "ay 7": 0.06278637706090973,
+    "max": 0.07933182846754919
+   },
+   {
+    "index": 13,
+    "ozellik": "customer_age",
+    "turkce_ad": "Yaş (onluk)",
+    "ay 6": 0.009645069901661264,
+    "ay 7": 0.04465341244043911,
+    "max": 0.04465341244043911
+   },
+   {
+    "index": 14,
+    "ozellik": "housing_status",
+    "turkce_ad": "Konut durumu",
+    "ay 6": 0.036424036689132126,
+    "ay 7": 0.04051467020860342,
+    "max": 0.04051467020860342
+   },
+   {
+    "index": 15,
+    "ozellik": "payment_type",
+    "turkce_ad": "Ödeme planı türü",
+    "ay 6": 0.019492318520067144,
+    "ay 7": 0.03961149259211656,
+    "max": 0.03961149259211656
+   },
+   {
+    "index": 16,
+    "ozellik": "intended_balcon_amount_eksik",
+    "turkce_ad": "Başlangıç transfer tutarı eksik",
+    "ay 6": 0.0018505345493665293,
+    "ay 7": 0.03567359706562622,
+    "max": 0.03567359706562622
+   },
+   {
+    "index": 17,
+    "ozellik": "days_since_request",
+    "turkce_ad": "Başvurudan beri geçen gün",
+    "ay 6": 0.014703598755042048,
+    "ay 7": 0.03019789086894359,
+    "max": 0.03019789086894359
+   },
+   {
+    "index": 18,
+    "ozellik": "device_os",
+    "turkce_ad": "Cihaz işletim sistemi",
+    "ay 6": 0.027516274368641604,
+    "ay 7": 0.002417802131792009,
+    "max": 0.027516274368641604
+   },
+   {
+    "index": 19,
+    "ozellik": "bank_months_count",
+    "turkce_ad": "Önceki hesap yaşı (ay)",
+    "ay 6": 0.011107234581341992,
+    "ay 7": 0.027019265565608335,
+    "max": 0.027019265565608335
+   },
+   {
+    "index": 20,
+    "ozellik": "keep_alive_session",
+    "turkce_ad": "Oturumu açık tut",
+    "ay 6": 1.4083101202347953e-05,
+    "ay 7": 0.026320990402411877,
+    "max": 0.026320990402411877
+   },
+   {
+    "index": 21,
+    "ozellik": "phone_home_valid",
+    "turkce_ad": "Ev telefonu geçerli",
+    "ay 6": 0.0074296609412872975,
+    "ay 7": 0.02519533307584996,
+    "max": 0.02519533307584996
+   },
+   {
+    "index": 22,
+    "ozellik": "employment_status",
+    "turkce_ad": "İstihdam durumu",
+    "ay 6": 0.020835795614600913,
+    "ay 7": 0.02030553649678548,
+    "max": 0.020835795614600913
+   },
+   {
+    "index": 23,
+    "ozellik": "email_is_free",
+    "turkce_ad": "Ücretsiz e-posta",
+    "ay 6": 0.020474856077416705,
+    "ay 7": 0.008012216428185146,
+    "max": 0.020474856077416705
+   },
+   {
+    "index": 24,
+    "ozellik": "intended_balcon_amount",
+    "turkce_ad": "Başlangıç transfer tutarı",
+    "ay 6": 0.019618009439795643,
+    "ay 7": 0.016380878415137384,
+    "max": 0.019618009439795643
+   },
+   {
+    "index": 25,
+    "ozellik": "device_distinct_emails_8w",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf)",
+    "ay 6": 0.009785844323296003,
+    "ay 7": 0.018323542687451844,
+    "max": 0.018323542687451844
+   },
+   {
+    "index": 26,
+    "ozellik": "prev_address_months_count_eksik",
+    "turkce_ad": "Önceki adreste süre (ay) eksik",
+    "ay 6": 0.006831432869167318,
+    "ay 7": 0.018027498989771417,
+    "max": 0.018027498989771417
+   },
+   {
+    "index": 27,
+    "ozellik": "phone_mobile_valid",
+    "turkce_ad": "Cep telefonu geçerli",
+    "ay 6": 0.009149654954802723,
+    "ay 7": 0.00231100278459735,
+    "max": 0.009149654954802723
+   },
+   {
+    "index": 28,
+    "ozellik": "bank_months_count_eksik",
+    "turkce_ad": "Önceki hesap yaşı (ay) eksik",
+    "ay 6": 0.00022468727871099365,
+    "ay 7": 0.006016555769274358,
+    "max": 0.006016555769274358
+   },
+   {
+    "index": 29,
+    "ozellik": "has_other_cards",
+    "turkce_ad": "Başka kartı var",
+    "ay 6": 0.0014306059056666454,
+    "ay 7": 0.005728362104404335,
+    "max": 0.005728362104404335
+   },
+   {
+    "index": 30,
+    "ozellik": "current_address_months_count_eksik",
+    "turkce_ad": "Mevcut adreste süre (ay) eksik",
+    "ay 6": 8.870322363707908e-06,
+    "ay 7": 0.0038892013996185363,
+    "max": 0.0038892013996185363
+   },
+   {
+    "index": 31,
+    "ozellik": "source",
+    "turkce_ad": "Kaynak (web/uygulama)",
+    "ay 6": 0.0002501588802965329,
+    "ay 7": 0.0020089975358462864,
+    "max": 0.0020089975358462864
+   },
+   {
+    "index": 32,
+    "ozellik": "foreign_request",
+    "turkce_ad": "Yurt dışından başvuru",
+    "ay 6": 0.0003779317480445714,
+    "ay 7": 0.000824255913339894,
+    "max": 0.000824255913339894
+   },
+   {
+    "index": 33,
+    "ozellik": "session_length_in_minutes_eksik",
+    "turkce_ad": "Oturum süresi (dk) eksik",
+    "ay 6": 0.0003334306893165735,
+    "ay 7": 1.1097262110574031e-05,
+    "max": 0.0003334306893165735
+   },
+   {
+    "index": 34,
+    "ozellik": "device_distinct_emails_8w_eksik",
+    "turkce_ad": "Cihazdaki farklı e-posta (8 hf) eksik",
+    "ay 6": 6.78592762484428e-06,
+    "ay 7": 0.00016904993973507632,
+    "max": 0.00016904993973507632
+   }
+  ],
+  "psi_ay": [
+   {
+    "index": 0,
+    "velocity_4w": 0.0,
+    "velocity_24h": 0.0,
+    "velocity_6h": 0.0,
+    "zip_count_4w": 0.0,
+    "date_of_birth_distinct_emails_4w": 0.0
+   },
+   {
+    "index": 1,
+    "velocity_4w": 3.9198090660006493,
+    "velocity_24h": 0.23184679504899391,
+    "velocity_6h": 0.16546887475222427,
+    "zip_count_4w": 0.22073407546771703,
+    "date_of_birth_distinct_emails_4w": 0.08880785466225229
+   },
+   {
+    "index": 2,
+    "velocity_4w": 4.6829961791714725,
+    "velocity_24h": 0.4580495689122051,
+    "velocity_6h": 0.23803461571932702,
+    "zip_count_4w": 0.2149491227939921,
+    "date_of_birth_distinct_emails_4w": 0.13106434907137485
+   },
+   {
+    "index": 3,
+    "velocity_4w": 5.460406586133344,
+    "velocity_24h": 0.6834621467867144,
+    "velocity_6h": 0.3243273284104562,
+    "zip_count_4w": 0.35845311494505017,
+    "date_of_birth_distinct_emails_4w": 0.20909348781618334
+   },
+   {
+    "index": 4,
+    "velocity_4w": 5.442529546409915,
+    "velocity_24h": 1.2648661771559941,
+    "velocity_6h": 0.6379552783056074,
+    "zip_count_4w": 0.3827099493162232,
+    "date_of_birth_distinct_emails_4w": 0.2649831745450192
+   },
+   {
+    "index": 5,
+    "velocity_4w": 5.992150484627199,
+    "velocity_24h": 1.8601075114826875,
+    "velocity_6h": 1.0452425198179942,
+    "zip_count_4w": 0.7161433411209501,
+    "date_of_birth_distinct_emails_4w": 0.5125906293554945
+   },
+   {
+    "index": 6,
+    "velocity_4w": 6.135533051902875,
+    "velocity_24h": 2.587514287751019,
+    "velocity_6h": 1.7513308800132044,
+    "zip_count_4w": 0.9094997697639905,
+    "date_of_birth_distinct_emails_4w": 0.7484331138955783
+   },
+   {
+    "index": 7,
+    "velocity_4w": 5.7051073001176,
+    "velocity_24h": 3.344411744211559,
+    "velocity_6h": 2.408760321257146,
+    "zip_count_4w": 1.5446511063081776,
+    "date_of_birth_distinct_emails_4w": 0.9363220209224872
+   }
+  ],
+  "kayan_ozellikler": [
+   "velocity_4w",
+   "velocity_24h",
+   "velocity_6h",
+   "zip_count_4w",
+   "date_of_birth_distinct_emails_4w"
+  ],
+  "adversarial": {
+   "tüm özellikler": {
+    "auc": 0.9429585642126257,
+    "ilk5": [
+     "velocity_4w",
+     "velocity_24h",
+     "velocity_6h",
+     "date_of_birth_distinct_emails_4w",
+     "zip_count_4w"
+    ]
+   },
+   "hız (velocity) özellikleri hariç": {
+    "auc": 0.7903269733133889,
+    "ilk5": [
+     "date_of_birth_distinct_emails_4w",
+     "zip_count_4w",
+     "credit_risk_score",
+     "proposed_credit_limit",
+     "bank_branch_count_8w"
+    ]
+   }
+  },
+  "zaman_ici_disi": [
+   {
+    "index": 0,
+    "kume": "Zaman-içi (ay 0–5, rastgele %20)",
+    "n": 158998,
+    "sahte_orani": 0.010251701279261375,
+    "roc_auc": 0.8988161428816922,
+    "roc_auc_alt": 0.8911830256286114,
+    "roc_auc_ust": 0.90504373995029,
+    "recall_5fpr": 0.5607361963190184,
+    "recall_alt": 0.5353525099716123,
+    "recall_ust": 0.5822276948312028,
+    "pr_auc": 0.17059363758424806
+   },
+   {
+    "index": 1,
+    "kume": "Ay 6",
+    "n": 108168,
+    "sahte_orani": 0.013405073589231566,
+    "roc_auc": 0.8931799437899821,
+    "roc_auc_alt": 0.8842567098549953,
+    "roc_auc_ust": 0.9005975861148616,
+    "recall_5fpr": 0.5296551724137931,
+    "recall_alt": 0.5041729667138938,
+    "recall_ust": 0.5616038995726496,
+    "pr_auc": 0.18199466139720077
+   },
+   {
+    "index": 2,
+    "kume": "Ay 7",
+    "n": 96843,
+    "sahte_orani": 0.014745515938167962,
+    "roc_auc": 0.8976522726682247,
+    "roc_auc_alt": 0.8902843562538707,
+    "roc_auc_ust": 0.904712605687238,
+    "recall_5fpr": 0.5742296918767507,
+    "recall_alt": 0.5499650593990216,
+    "recall_ust": 0.6028569743426403,
+    "pr_auc": 0.21737982182890336
+   }
+  ],
+  "pencere": [
+   {
+    "index": 0,
+    "egitim_son_ay": 2,
+    "test_ay": 3,
+    "uzaklik": 1,
+    "roc_auc": 0.9140713295237446,
+    "recall_5fpr": 0.5732758620689655,
+    "pr_auc": 0.1587203729692323
+   },
+   {
+    "index": 1,
+    "egitim_son_ay": 2,
+    "test_ay": 4,
+    "uzaklik": 2,
+    "roc_auc": 0.9107844914485853,
+    "recall_5fpr": 0.5792011019283747,
+    "pr_auc": 0.18176288552936734
+   },
+   {
+    "index": 2,
+    "egitim_son_ay": 2,
+    "test_ay": 5,
+    "uzaklik": 3,
+    "roc_auc": 0.8948471175443024,
+    "recall_5fpr": 0.5322466335931963,
+    "pr_auc": 0.18490882356121388
+   },
+   {
+    "index": 3,
+    "egitim_son_ay": 2,
+    "test_ay": 6,
+    "uzaklik": 4,
+    "roc_auc": 0.8918361637599834,
+    "recall_5fpr": 0.5213793103448275,
+    "pr_auc": 0.17607748857158087
+   },
+   {
+    "index": 4,
+    "egitim_son_ay": 2,
+    "test_ay": 7,
+    "uzaklik": 5,
+    "roc_auc": 0.8953133525065425,
+    "recall_5fpr": 0.5686274509803921,
+    "pr_auc": 0.21552578930991195
+   },
+   {
+    "index": 5,
+    "egitim_son_ay": 3,
+    "test_ay": 4,
+    "uzaklik": 1,
+    "roc_auc": 0.912089664763525,
+    "recall_5fpr": 0.5826446280991735,
+    "pr_auc": 0.18592253844887272
+   },
+   {
+    "index": 6,
+    "egitim_son_ay": 3,
+    "test_ay": 5,
+    "uzaklik": 2,
+    "roc_auc": 0.8974940542332401,
+    "recall_5fpr": 0.5457122608079377,
+    "pr_auc": 0.19470819282786317
+   },
+   {
+    "index": 7,
+    "egitim_son_ay": 3,
+    "test_ay": 6,
+    "uzaklik": 3,
+    "roc_auc": 0.8928808506595856,
+    "recall_5fpr": 0.5241379310344828,
+    "pr_auc": 0.18094723099629026
+   },
+   {
+    "index": 8,
+    "egitim_son_ay": 3,
+    "test_ay": 7,
+    "uzaklik": 4,
+    "roc_auc": 0.8964413234769357,
+    "recall_5fpr": 0.5700280112044818,
+    "pr_auc": 0.21928524907165434
+   },
+   {
+    "index": 9,
+    "egitim_son_ay": 4,
+    "test_ay": 5,
+    "uzaklik": 1,
+    "roc_auc": 0.8978837849933035,
+    "recall_5fpr": 0.5364989369241673,
+    "pr_auc": 0.1963190950358756
+   },
+   {
+    "index": 10,
+    "egitim_son_ay": 4,
+    "test_ay": 6,
+    "uzaklik": 2,
+    "roc_auc": 0.8919078706303626,
+    "recall_5fpr": 0.523448275862069,
+    "pr_auc": 0.18106713643385913
+   },
+   {
+    "index": 11,
+    "egitim_son_ay": 4,
+    "test_ay": 7,
+    "uzaklik": 3,
+    "roc_auc": 0.8964763319780565,
+    "recall_5fpr": 0.5812324929971989,
+    "pr_auc": 0.2220702156399188
+   },
+   {
+    "index": 12,
+    "egitim_son_ay": 5,
+    "test_ay": 6,
+    "uzaklik": 1,
+    "roc_auc": 0.8933370449092065,
+    "recall_5fpr": 0.5262068965517241,
+    "pr_auc": 0.18046674852983374
+   },
+   {
+    "index": 13,
+    "egitim_son_ay": 5,
+    "test_ay": 7,
+    "uzaklik": 2,
+    "roc_auc": 0.8985554186040606,
+    "recall_5fpr": 0.5819327731092437,
+    "pr_auc": 0.2169827092373357
+   }
+  ],
+  "uzaklik_ortalama": [
+   {
+    "index": 0,
+    "uzaklik": 1,
+    "roc_auc": 0.9043454560474449,
+    "recall_5fpr": 0.5546565809110076
+   },
+   {
+    "index": 1,
+    "uzaklik": 2,
+    "roc_auc": 0.8996854587290621,
+    "recall_5fpr": 0.5575736029269063
+   },
+   {
+    "index": 2,
+    "uzaklik": 3,
+    "roc_auc": 0.8947347667273148,
+    "recall_5fpr": 0.545872352541626
+   },
+   {
+    "index": 3,
+    "uzaklik": 4,
+    "roc_auc": 0.8941387436184596,
+    "recall_5fpr": 0.5457036607746546
+   },
+   {
+    "index": 4,
+    "uzaklik": 5,
+    "roc_auc": 0.8953133525065425,
+    "recall_5fpr": 0.5686274509803921
+   }
+  ],
+  "kayan_pencere": [
+   {
+    "index": 0,
+    "egitim": "Tüm geçmiş (ay 0–5)",
+    "test_ay": 6,
+    "roc_auc": 0.8933370449092065,
+    "recall_5fpr": 0.5262068965517241
+   },
+   {
+    "index": 1,
+    "egitim": "Tüm geçmiş (ay 0–5)",
+    "test_ay": 7,
+    "roc_auc": 0.8985554186040606,
+    "recall_5fpr": 0.5819327731092437
+   },
+   {
+    "index": 2,
+    "egitim": "Son 3 ay (ay 3–5)",
+    "test_ay": 6,
+    "roc_auc": 0.8912772818598292,
+    "recall_5fpr": 0.5241379310344828
+   },
+   {
+    "index": 3,
+    "egitim": "Son 3 ay (ay 3–5)",
+    "test_ay": 7,
+    "roc_auc": 0.8954399775945594,
+    "recall_5fpr": 0.5749299719887955
+   }
+  ],
+  "esik_kaymasi": [
+   {
+    "index": 0,
+    "ay": 5,
+    "gerceklesen_FPR": 0.04986769794422959,
+    "duyarlilik": 0.5364989369241673,
+    "isaretlenen_oran": 0.055622134877601134,
+    "isaretlenen_sayi": 6637,
+    "en_iyi_esikte_duyarlilik": 0.5364989369241673
+   },
+   {
+    "index": 1,
+    "ay": 6,
+    "gerceklesen_FPR": 0.0661931445491857,
+    "duyarlilik": 0.5862068965517241,
+    "isaretlenen_oran": 0.07316396716219215,
+    "isaretlenen_sayi": 7914,
+    "en_iyi_esikte_duyarlilik": 0.523448275862069
+   },
+   {
+    "index": 2,
+    "ay": 7,
+    "gerceklesen_FPR": 0.05695121312162658,
+    "duyarlilik": 0.6029411764705882,
+    "isaretlenen_oran": 0.06500211682826844,
+    "isaretlenen_sayi": 6295,
+    "en_iyi_esikte_duyarlilik": 0.5812324929971989
+   }
+  ],
+  "esik_ay5": 0.028760558042264506,
+  "dayanik": [
+   {
+    "index": 0,
+    "model": "Tüm özellikler",
+    "test_ay": 6,
+    "roc_auc": 0.8933370449092065,
+    "recall_5fpr": 0.5262068965517241
+   },
+   {
+    "index": 1,
+    "model": "Tüm özellikler",
+    "test_ay": 7,
+    "roc_auc": 0.8985554186040606,
+    "recall_5fpr": 0.5819327731092437
+   },
+   {
+    "index": 2,
+    "model": "PSI>0,25 hariç (5 özellik)",
+    "test_ay": 6,
+    "roc_auc": 0.891687315134764,
+    "recall_5fpr": 0.516551724137931
+   },
+   {
+    "index": 3,
+    "model": "PSI>0,25 hariç (5 özellik)",
+    "test_ay": 7,
+    "roc_auc": 0.8974753072638164,
+    "recall_5fpr": 0.5714285714285714
+   }
+  ]
+ },
+ "06_rq3": {
+  "taban": [
+   {
+    "index": 0,
+    "grup": "Genç (<50)",
+    "n": 171232,
+    "sahte_orani": 0.011031816482900393,
+    "pay": 0.8352332313875841
+   },
+   {
+    "index": 1,
+    "grup": "Yaşlı (50+)",
+    "n": 33779,
+    "sahte_orani": 0.02927854584209124,
+    "pay": 0.16476676861241593
+   }
+  ],
+  "esik": 0.041992843143771844,
+  "grup": [
+   {
+    "index": 0,
+    "grup": "Genç (<50)",
+    "n": 171232,
+    "sahte_orani": 0.011031816482900393,
+    "FPR": 0.03799389404935545,
+    "TPR": 0.4838538909475913,
+    "kesinlik": 0.12438758845944475,
+    "isaretlenen_oran": 0.042912539712203324,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 1,
+    "grup": "Yaşlı (50+)",
+    "n": 33779,
+    "sahte_orani": 0.02927854584209124,
+    "FPR": 0.11027752363525466,
+    "TPR": 0.6865520728008089,
+    "kesinlik": 0.1580908032596042,
+    "isaretlenen_oran": 0.1271500044406288,
+    "esik": 0.041992843143771844
+   }
+  ],
+  "fpr_orani": 0.3445298080415833,
+  "fpr_orani_ci": [
+   0.3307909395438941,
+   0.3573768214168583
+  ],
+  "yasli_genc_fpr_kat": 2.9025064788568433,
+  "onluk": [
+   {
+    "index": 0,
+    "yas": 10,
+    "n": 5096,
+    "sahte_orani": 0.0043171114599686025,
+    "FPR": 0.0130074891604257,
+    "TPR": 0.22727272727272727,
+    "kesinlik": 0.07042253521126761,
+    "isaretlenen_oran": 0.013932496075353218,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 1,
+    "yas": 20,
+    "n": 46341,
+    "sahte_orani": 0.00666796141645627,
+    "FPR": 0.01731404240528328,
+    "TPR": 0.3300970873786408,
+    "kesinlik": 0.11345939933259176,
+    "isaretlenen_oran": 0.019399667680887335,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 2,
+    "yas": 30,
+    "n": 63322,
+    "sahte_orani": 0.01127570196772054,
+    "FPR": 0.037519166879632,
+    "TPR": 0.4579831932773109,
+    "kesinlik": 0.12219730941704036,
+    "isaretlenen_oran": 0.042260193929440006,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 3,
+    "yas": 40,
+    "n": 56473,
+    "sahte_orani": 0.014945195048961451,
+    "FPR": 0.057919430512862,
+    "TPR": 0.5687203791469194,
+    "kesinlik": 0.12965964343598055,
+    "isaretlenen_oran": 0.06555345032139252,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 4,
+    "yas": 50,
+    "n": 25676,
+    "sahte_orani": 0.024536532170119956,
+    "FPR": 0.09921743991056456,
+    "TPR": 0.6603174603174603,
+    "kesinlik": 0.14339882799034814,
+    "isaretlenen_oran": 0.11298488861193333,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 5,
+    "yas": 60,
+    "n": 6464,
+    "sahte_orani": 0.04285272277227723,
+    "FPR": 0.1428802327460805,
+    "TPR": 0.7256317689530686,
+    "kesinlik": 0.18525345622119815,
+    "isaretlenen_oran": 0.16785272277227722,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 6,
+    "yas": 70,
+    "n": 1339,
+    "sahte_orani": 0.05078416728902166,
+    "FPR": 0.14634146341463414,
+    "TPR": 0.7352941176470589,
+    "kesinlik": 0.211864406779661,
+    "isaretlenen_oran": 0.17625093353248694,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 7,
+    "yas": 80,
+    "n": 284,
+    "sahte_orani": 0.04929577464788732,
+    "FPR": 0.2037037037037037,
+    "TPR": 0.8571428571428571,
+    "kesinlik": 0.1791044776119403,
+    "isaretlenen_oran": 0.23591549295774647,
+    "esik": 0.041992843143771844
+   },
+   {
+    "index": 8,
+    "yas": 90,
+    "n": 16,
+    "sahte_orani": 0.0,
+    "FPR": 0.375,
+    "TPR": 0.0,
+    "kesinlik": 0.0,
+    "isaretlenen_oran": 0.375,
+    "esik": 0.041992843143771844
+   }
+  ],
+  "yassiz": [
+   {
+    "index": 0,
+    "grup": "Genç (<50)",
+    "n": 171232,
+    "sahte_orani": 0.011031816482900393,
+    "FPR": 0.04125945566099573,
+    "TPR": 0.5007940709370037,
+    "kesinlik": 0.11924870792890457,
+    "isaretlenen_oran": 0.04632895720426088,
+    "esik": 0.04268042276429034
+   },
+   {
+    "index": 1,
+    "grup": "Yaşlı (50+)",
+    "n": 33779,
+    "sahte_orani": 0.02927854584209124,
+    "FPR": 0.09508996645318694,
+    "TPR": 0.6501516683518705,
+    "kesinlik": 0.17096516883807497,
+    "isaretlenen_oran": 0.11134136593741674,
+    "esik": 0.04268042276429034
+   }
+  ],
+  "vekil_auc": 0.8556221523150183,
+  "vekil_ilk": [
+   "date_of_birth_distinct_emails_4w",
+   "employment_status",
+   "housing_status",
+   "current_address_months_count",
+   "velocity_4w"
+  ],
+  "politika": [
+   {
+    "index": 0,
+    "politika": "Ortak eşik",
+    "FPR Genç": 0.03799389404935545,
+    "FPR Yaşlı": 0.11027752363525466,
+    "FPR oranı": 0.3445298080415833,
+    "duyarlılık": 0.5535093815149409,
+    "TPR Genç": 0.4838538909475913,
+    "TPR Yaşlı": 0.6865520728008089
+   },
+   {
+    "index": 1,
+    "politika": "Yaş özelliği çıkarıldı",
+    "FPR Genç": 0.04125945566099573,
+    "FPR Yaşlı": 0.09508996645318694,
+    "FPR oranı": 0.43389915045671906,
+    "duyarlılık": 0.5521195274496178,
+    "TPR Genç": 0.5007940709370037,
+    "TPR Yaşlı": 0.6501516683518705
+   },
+   {
+    "index": 2,
+    "politika": "Gruba özel eşik",
+    "FPR Genç": 0.049839674506770286,
+    "FPR Yaşlı": 0.049984751448612384,
+    "FPR oranı": 0.9970975760079303,
+    "duyarlılık": 0.5191104933981932,
+    "TPR Genç": 0.5267337215457915,
+    "TPR Yaşlı": 0.5045500505561172
+   }
+  ],
+  "gercekci": [
+   {
+    "index": 0,
+    "politika": "Ortak eşik (ay 5'te seçildi)",
+    "FPR Genç": 0.04649734562397029,
+    "FPR Yaşlı": 0.14101860323269289,
+    "FPR oranı": 0.32972490549523914,
+    "FPR (genel)": 0.06183057689738934,
+    "duyarlılık (genel)": 0.5945100764419736
+   },
+   {
+    "index": 1,
+    "politika": "Gruba özel eşik (ay 5'te seçildi)",
+    "FPR Genç": 0.06173860153652646,
+    "FPR Yaşlı": 0.06633119853613907,
+    "FPR oranı": 0.9307626410954953,
+    "FPR (genel)": 0.062483612275086205,
+    "duyarlılık (genel)": 0.5708825573314802
+   }
+  ],
+  "gruba_ozel_esik": {
+   "Genç (<50)": 0.03303881706348648,
+   "Yaşlı (50+)": 0.0898567488098604
+  },
+  "noktalar": [
+   {
+    "index": 0,
+    "model": "LR|yok",
+    "recall": 0.5086865879082696,
+    "fpr_orani": 0.3006371061908919
+   },
+   {
+    "index": 1,
+    "model": "LGBM|yok",
+    "recall": 0.5535093815149409,
+    "fpr_orani": 0.3445298080415833
+   },
+   {
+    "index": 2,
+    "model": "LR|agirlik",
+    "recall": 0.5020847810979847,
+    "fpr_orani": 0.29913645172953407
+   },
+   {
+    "index": 3,
+    "model": "LGBM|agirlik",
+    "recall": 0.5354412786657401,
+    "fpr_orani": 0.3316335163896759
+   },
+   {
+    "index": 4,
+    "model": "LR|smote",
+    "recall": 0.45205003474635164,
+    "fpr_orani": 0.45483543342917515
+   },
+   {
+    "index": 5,
+    "model": "LGBM|smote",
+    "recall": 0.448227936066713,
+    "fpr_orani": 0.8457573923863613
+   },
+   {
+    "index": 6,
+    "model": "LR|alt",
+    "recall": 0.5083391243919388,
+    "fpr_orani": 0.2995491490660369
+   },
+   {
+    "index": 7,
+    "model": "LGBM|alt",
+    "recall": 0.5548992355802641,
+    "fpr_orani": 0.34270399582311417
+   },
+   {
+    "index": 8,
+    "model": "LGBM|yaş yok",
+    "recall": 0.5521195274496178,
+    "fpr_orani": 0.43389915045671906
+   },
+   {
+    "index": 9,
+    "model": "LGBM|yok+gruba özel eşik",
+    "recall": 0.5191104933981932,
+    "fpr_orani": 0.9970975760079303
+   }
+  ],
+  "egri": [
+   {
+    "index": 0,
+    "fpr_hedef": 0.01,
+    "recall": 0.26059763724808893,
+    "fpr_orani": 0.26815677208398164
+   },
+   {
+    "index": 1,
+    "fpr_hedef": 0.02,
+    "recall": 0.3707435719249479,
+    "fpr_orani": 0.29443466478214186
+   },
+   {
+    "index": 2,
+    "fpr_hedef": 0.03,
+    "recall": 0.44649061848505905,
+    "fpr_orani": 0.3108741792495505
+   },
+   {
+    "index": 3,
+    "fpr_hedef": 0.05,
+    "recall": 0.5535093815149409,
+    "fpr_orani": 0.3445298080415833
+   },
+   {
+    "index": 4,
+    "fpr_hedef": 0.075,
+    "recall": 0.6302988186240445,
+    "fpr_orani": 0.36918419079359166
+   },
+   {
+    "index": 5,
+    "fpr_hedef": 0.1,
+    "recall": 0.6907574704656011,
+    "fpr_orani": 0.39708468613183734
+   },
+   {
+    "index": 6,
+    "fpr_hedef": 0.15,
+    "recall": 0.7800555941626129,
+    "fpr_orani": 0.4429241269132292
+   },
+   {
+    "index": 7,
+    "fpr_hedef": 0.2,
+    "recall": 0.834954829742877,
+    "fpr_orani": 0.48593901601749573
+   }
+  ]
+ },
+ "k01_tanimlayici": {
+  "genel": {
+   "satir": 1000000,
+   "sutun": 32,
+   "sayisal": 18,
+   "ikili": 6,
+   "kategorik": 5,
+   "nan_hucre": 0,
+   "tekrar_satir": 0,
+   "sahte_sayisi": 11029,
+   "sahte_orani": 0.011029,
+   "bellek_mb": 221.001488
+  },
+  "aylik_hacim": {
+   "0": 132440,
+   "1": 127620,
+   "2": 136979,
+   "3": 150936,
+   "4": 127691,
+   "5": 119323,
+   "6": 108168,
+   "7": 96843
+  },
+  "eksik": {
+   "prev_address_months_count": 0.71292,
+   "current_address_months_count": 0.004254,
+   "intended_balcon_amount": 0.742523,
+   "bank_months_count": 0.253635,
+   "session_length_in_minutes": 0.002015,
+   "device_distinct_emails_8w": 0.000359
+  },
+  "velocity6h_negatif": 44,
+  "spearman_ay": {
+   "income": 0.1194,
+   "name_email_similarity": -0.0401,
+   "prev_address_months_count": 0.0849,
+   "current_address_months_count": -0.0091,
+   "customer_age": 0.0135,
+   "days_since_request": -0.0222,
+   "intended_balcon_amount": 0.0087,
+   "zip_count_4w": -0.2877,
+   "velocity_6h": -0.4137,
+   "velocity_24h": -0.5546,
+   "velocity_4w": -0.8539,
+   "bank_branch_count_8w": -0.0513,
+   "date_of_birth_distinct_emails_4w": -0.2328,
+   "credit_risk_score": 0.1921,
+   "bank_months_count": -0.0066,
+   "proposed_credit_limit": -0.0123,
+   "session_length_in_minutes": -0.1088,
+   "device_distinct_emails_8w": -0.0503,
+   "email_is_free": -0.0651,
+   "phone_home_valid": 0.0565,
+   "phone_mobile_valid": 0.0338,
+   "has_other_cards": 0.0467,
+   "foreign_request": -0.0185,
+   "keep_alive_session": -0.0264
+  }
+ },
+ "k02_on_isleme": {
+  "secim": {
+   "sayisal": [
+    "income",
+    "name_email_similarity",
+    "current_address_months_count",
+    "zip_count_4w",
+    "bank_branch_count_8w",
+    "date_of_birth_distinct_emails_4w",
+    "credit_risk_score",
+    "bank_months_count",
+    "proposed_credit_limit",
+    "session_length_in_minutes"
+   ],
+   "ayrik": [
+    "days_since_request"
+   ],
+   "ikili": [
+    "email_is_free",
+    "phone_home_valid",
+    "phone_mobile_valid",
+    "has_other_cards",
+    "keep_alive_session"
+   ],
+   "gosterge": [
+    "prev_address_months_count_eksik",
+    "intended_balcon_amount_eksik",
+    "bank_months_count_eksik"
+   ],
+   "kategorik": [
+    "employment_status",
+    "housing_status",
+    "device_os"
+   ]
+  },
+  "n_ozellik": 22,
+  "n_sutun": 34,
+  "elenen": [
+   {
+    "sutun": "fraud_bool",
+    "kural": "Etiket: gizli",
+    "deger": "dış doğrulama için saklandı"
+   },
+   {
+    "sutun": "month",
+    "kural": "Zaman",
+    "deger": "yalnızca kararlılık analizi"
+   },
+   {
+    "sutun": "device_fraud_count",
+    "kural": "Tek değer",
+    "deger": "%100 aynı"
+   },
+   {
+    "sutun": "device_distinct_emails_8w",
+    "kural": "Neredeyse sabit",
+    "deger": "0.965"
+   },
+   {
+    "sutun": "foreign_request",
+    "kural": "Neredeyse sabit",
+    "deger": "0.974"
+   },
+   {
+    "sutun": "source",
+    "kural": "Neredeyse sabit",
+    "deger": "0.993"
+   },
+   {
+    "sutun": "velocity_6h",
+    "kural": "Zamana kayıyor (PSI)",
+    "deger": "0.39"
+   },
+   {
+    "sutun": "velocity_24h",
+    "kural": "Zamana kayıyor (PSI)",
+    "deger": "0.77"
+   },
+   {
+    "sutun": "velocity_4w",
+    "kural": "Zamana kayıyor (PSI)",
+    "deger": "3.70"
+   },
+   {
+    "sutun": "prev_address_months_count",
+    "kural": "Yarıdan fazlası eksik",
+    "deger": "0.715; göstergesi kaldı"
+   },
+   {
+    "sutun": "intended_balcon_amount",
+    "kural": "Yarıdan fazlası eksik",
+    "deger": "0.737; göstergesi kaldı"
+   },
+   {
+    "sutun": "payment_type",
+    "kural": "Aynı bilgiyi tekrar ediyor (ρ)",
+    "deger": "0.91"
+   },
+   {
+    "sutun": "customer_age",
+    "kural": "Korunan özellik",
+    "deger": "yalnızca adillik analizi (RQ3)"
+   }
+  ],
+  "mekanizma": [
+   {
+    "degisken": "prev_address_months_count",
+    "eksik_orani": 0.71292,
+    "ki_kare_konut": 12601.691490667568,
+    "p": 0.0,
+    "cramers_v_konut": 0.28984698826182487,
+    "eksikligi_tahmin_AUC": 0.7482147093539855
+   },
+   {
+    "degisken": "current_address_months_count",
+    "eksik_orani": 0.004254,
+    "ki_kare_konut": 315.0895532288595,
+    "p": 4.769403015782014e-65,
+    "cramers_v_konut": 0.045832270525533965,
+    "eksikligi_tahmin_AUC": 0.7371420464711469
+   },
+   {
+    "degisken": "intended_balcon_amount",
+    "eksik_orani": 0.742523,
+    "ki_kare_konut": 4314.630294703075,
+    "p": 0.0,
+    "cramers_v_konut": 0.16960012371660338,
+    "eksikligi_tahmin_AUC": 0.9693501478070008
+   },
+   {
+    "degisken": "bank_months_count",
+    "eksik_orani": 0.253635,
+    "ki_kare_konut": 992.0649244984794,
+    "p": 4.651361258694539e-211,
+    "cramers_v_konut": 0.0813250647913864,
+    "eksikligi_tahmin_AUC": 0.9677055619222543
+   },
+   {
+    "degisken": "session_length_in_minutes",
+    "eksik_orani": 0.002015,
+    "ki_kare_konut": 27.738806066179812,
+    "p": 0.0001052232446469243,
+    "cramers_v_konut": 0.013598726917418855,
+    "eksikligi_tahmin_AUC": 0.8809545441415048
+   }
+  ],
+  "satir_silme": {
+   "kalan_satir_orani": 0.06477
+  },
+  "doldurma": [
+   {
+    "yontem": "Genel sabit (-1)",
+    "hata_current_address_months_count": 1.040479180281677,
+    "hata_bank_months_count": 1.3977142768496171,
+    "hata_session_length_in_minutes": 1.1045465700724724,
+    "hata_ort": 1.1809133424012555,
+    "hata_hesap_yasi_ay": 16.127260083449237,
+    "ARI_medyana_gore": 0.37963609169325285
+   },
+   {
+    "yontem": "Ortalama",
+    "hata_current_address_months_count": 0.8084228038987177,
+    "hata_bank_months_count": 0.9065708572386965,
+    "hata_session_length_in_minutes": 0.658868375674948,
+    "hata_ort": 0.7912873456041206,
+    "hata_hesap_yasi_ay": 10.46029524125483,
+    "ARI_medyana_gore": 0.9916101580390985
+   },
+   {
+    "yontem": "Medyan",
+    "hata_current_address_months_count": 0.757255183836451,
+    "hata_bank_months_count": 0.9054314855380017,
+    "hata_session_length_in_minutes": 0.5951424530551709,
+    "hata_ort": 0.7526097074765411,
+    "hata_hesap_yasi_ay": 10.447148817802503,
+    "ARI_medyana_gore": 1.0
+   },
+   {
+    "yontem": "k-en yakın komşu (k=10)",
+    "hata_current_address_months_count": 0.7852336328338511,
+    "hata_bank_months_count": 0.9206917699111777,
+    "hata_session_length_in_minutes": 0.6846462489247366,
+    "hata_ort": 0.7968572172232551,
+    "hata_hesap_yasi_ay": 10.623226703755217,
+    "ARI_medyana_gore": 0.9528929196113092
+   },
+   {
+    "yontem": "Algoritmik (IterativeImputer)",
+    "hata_current_address_months_count": 0.7688228020296849,
+    "hata_bank_months_count": 0.9035232168678281,
+    "hata_session_length_in_minutes": 0.6506720438941112,
+    "hata_ort": 0.7743393542638747,
+    "hata_hesap_yasi_ay": 10.425130623052176,
+    "ARI_medyana_gore": 0.961224449882063
+   }
+  ],
+  "aykiri": {
+   "en_az_bir_IQR_satir_kumeleme": 0.4898684132736428,
+   "en_az_bir_IQR_satir_18": 0.558162
+  },
+  "aykiri_tablo": [
+   {
+    "degisken": "proposed_credit_limit",
+    "IQR_aykiri_orani": 0.2483883424802104,
+    "z3_aykiri_orani": 4.779940351375931e-05
+   },
+   {
+    "degisken": "bank_branch_count_8w",
+    "IQR_aykiri_orani": 0.18159370758589113,
+    "z3_aykiri_orani": 0.04241945486038171
+   },
+   {
+    "degisken": "session_length_in_minutes",
+    "IQR_aykiri_orani": 0.08184641548499413,
+    "z3_aykiri_orani": 0.024083352096695678
+   },
+   {
+    "degisken": "zip_count_4w",
+    "IQR_aykiri_orani": 0.052960481214205476,
+    "z3_aykiri_orani": 0.015479459464219001
+   },
+   {
+    "degisken": "current_address_months_count",
+    "IQR_aykiri_orani": 0.04375406452164747,
+    "z3_aykiri_orani": 0.020846829327198238
+   },
+   {
+    "degisken": "date_of_birth_distinct_emails_4w",
+    "IQR_aykiri_orani": 0.011578776561688275,
+    "z3_aykiri_orani": 0.004867991884164435
+   },
+   {
+    "degisken": "credit_risk_score",
+    "IQR_aykiri_orani": 0.0077258930626713075,
+    "z3_aykiri_orani": 0.003306963995728243
+   },
+   {
+    "degisken": "income",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0
+   },
+   {
+    "degisken": "name_email_similarity",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0
+   },
+   {
+    "degisken": "bank_months_count",
+    "IQR_aykiri_orani": 0.0,
+    "z3_aykiri_orani": 0.0
+   }
+  ],
+  "uzaklik_payi_ham": {
+   "zip_count_4w": 0.6899057030677795,
+   "proposed_credit_limit": 0.16113722324371338,
+   "bank_branch_count_8w": 0.14036709070205688,
+   "current_address_months_count": 0.005219124257564545,
+   "credit_risk_score": 0.00324528431519866
+  },
+  "uzaklik_payi_donusmus": {
+   "income": 0.07410582900047302,
+   "date_of_birth_distinct_emails_4w": 0.07400127500295639,
+   "proposed_credit_limit": 0.07393225282430649,
+   "current_address_months_count": 0.0738648846745491,
+   "bank_branch_count_8w": 0.07369804382324219
+  },
+  "carpiklik": [
+   {
+    "sutun": "income",
+    "ham": -0.317783735770918,
+    "kirpilmis": -0.317783735770918,
+    "log": -0.317783735770918,
+    "yeo_johnson": -0.18371473904618701
+   },
+   {
+    "sutun": "name_email_similarity",
+    "ham": 0.008769094604542,
+    "kirpilmis": 0.009266179622552197,
+    "log": 0.009266179622552197,
+    "yeo_johnson": -0.058167622566423854
+   },
+   {
+    "sutun": "current_address_months_count",
+    "ham": 1.390393640844643,
+    "kirpilmis": 1.391286072048851,
+    "log": -0.592051724982029,
+    "yeo_johnson": -0.06166280045301804
+   },
+   {
+    "sutun": "zip_count_4w",
+    "ham": 1.3743128122225166,
+    "kirpilmis": 1.3394965676585369,
+    "log": -0.06500207233865503,
+    "yeo_johnson": -0.000571621261406804
+   },
+   {
+    "sutun": "bank_branch_count_8w",
+    "ham": 2.7152409602442433,
+    "kirpilmis": 2.7040808209698906,
+    "log": 0.8923361567193401,
+    "yeo_johnson": 0.1611974752985362
+   },
+   {
+    "sutun": "date_of_birth_distinct_emails_4w",
+    "ham": 0.6053461865535772,
+    "kirpilmis": 0.5237343999917641,
+    "log": 0.5237343999917641,
+    "yeo_johnson": -0.04453861272077238
+   },
+   {
+    "sutun": "credit_risk_score",
+    "ham": 0.3051350061395934,
+    "kirpilmis": 0.3326164220871682,
+    "log": 0.3326164220871682,
+    "yeo_johnson": 0.19573266427917793
+   },
+   {
+    "sutun": "bank_months_count",
+    "ham": 0.048769782379612714,
+    "kirpilmis": 0.04165022970293328,
+    "log": 0.04165022970293328,
+    "yeo_johnson": -0.2983573624210582
+   },
+   {
+    "sutun": "proposed_credit_limit",
+    "ham": 1.2447716996898661,
+    "kirpilmis": 1.2446374793033483,
+    "log": 0.8449238266978593,
+    "yeo_johnson": 0.5710805095714205
+   },
+   {
+    "sutun": "session_length_in_minutes",
+    "ham": 3.2570081449846966,
+    "kirpilmis": 2.9466445901895097,
+    "log": 0.4914241954588033,
+    "yeo_johnson": 0.013144522940402813
+   },
+   {
+    "sutun": "days_since_request",
+    "ham": 9.144983961508736,
+    "kirpilmis": 5.169469282155174,
+    "log": 3.5072326543661796,
+    "yeo_johnson": 2.5167401902679143
+   }
+  ],
+  "carpiklik_ort": {
+   "ham": 1.1267531063434209,
+   "kirpilmis": 1.0851196497345472,
+   "log": 0.41107889433720224,
+   "yeo_johnson": 0.15881679305584037
+  },
+  "tuzak": {
+   "zaman": {
+    "V_ay_once": 0.3667900779237686,
+    "V_ay_sonra": 0.11096584271506801,
+    "pay_kaymasi_once": 0.6527943124726696,
+    "pay_kaymasi_sonra": 0.1723764651857006,
+    "eta2_once": {
+     "proposed_credit_limit": 0.6710054874420166,
+     "credit_risk_score": 0.4952630400657654,
+     "velocity_4w": 0.29750198125839233,
+     "velocity_24h": 0.27939867973327637
+    }
+   },
+   "tekrar": {
+    "V_odeme_once": 0.4866323242871701,
+    "V_odeme_sonra": 0.12014565067068636,
+    "eta2_once": {
+     "proposed_credit_limit": 0.6990302801132202,
+     "credit_risk_score": 0.4924328327178955,
+     "bank_months_count_eksik": 0.475452721118927,
+     "payment_type=AC": 0.47287508845329285
+    }
+   },
+   "secilen": {
+    "eta2": {
+     "proposed_credit_limit": 0.6758202910423279,
+     "credit_risk_score": 0.4958003759384155,
+     "current_address_months_count": 0.4063076376914978,
+     "prev_address_months_count_eksik": 0.3052982985973358,
+     "date_of_birth_distinct_emails_4w": 0.11712943017482758,
+     "housing_status=BA": 0.1167769506573677
+    },
+    "paylar": [
+     0.31222,
+     0.32775,
+     0.36003
+    ]
+   }
+  }
+ },
+ "k03_kumeleme": {
+  "Q": 5,
+  "aciklanan_varyans": 0.4788670241832733,
+  "bilesen80": 12,
+  "oran": [
+   0.13640451431274414,
+   0.09918185323476791,
+   0.08520442992448807,
+   0.08065618574619293,
+   0.07742003351449966,
+   0.07280982285737991,
+   0.06859222799539566,
+   0.06415431946516037,
+   0.05457884445786476,
+   0.02719060145318508,
+   0.025742972269654274,
+   0.02261677011847496
+  ],
+  "ozdeger": [
+   1.8517334461212158,
+   1.3411321640014648,
+   1.1529216766357422,
+   1.085106372833252,
+   1.0474939346313477,
+   0.9927297830581665,
+   0.9308165907859802,
+   0.8699255585670471,
+   0.7357228398323059,
+   0.37472623586654663,
+   0.3471898138523102,
+   0.30715206265449524,
+   0.2881248891353607,
+   0.2645185589790344
+  ],
+  "bos_sinir": [
+   1.0219391584396362,
+   1.0163997411727905,
+   1.012760877609253,
+   1.0077621936798096,
+   1.0039570331573486,
+   1.0005629062652588,
+   0.9958804845809937,
+   0.9932762384414673,
+   0.9903586506843567,
+   0.9841424822807312,
+   0.24983079731464386,
+   0.24597130715847015,
+   0.24159720540046692,
+   0.2358207106590271
+  ],
+  "yukler": {
+   "PC1": {
+    "credit_risk_score": 0.6200000047683716,
+    "proposed_credit_limit": 0.6000000238418579
+   },
+   "PC2": {
+    "current_address_months_count": 0.6840000152587891,
+    "date_of_birth_distinct_emails_4w": -0.4009999930858612
+   },
+   "PC3": {
+    "income": 0.3089999854564667,
+    "name_email_similarity": -0.3659999966621399,
+    "bank_branch_count_8w": 0.6800000071525574
+   },
+   "PC4": {
+    "name_email_similarity": 0.421999990940094,
+    "zip_count_4w": 0.5370000004768372,
+    "bank_branch_count_8w": 0.3799999952316284,
+    "date_of_birth_distinct_emails_4w": 0.5199999809265137
+   },
+   "PC5": {
+    "bank_branch_count_8w": 0.36899998784065247,
+    "session_length_in_minutes": 0.8389999866485596
+   }
+  },
+  "k_secimi": [
+   {
+    "k": 2,
+    "inertia": 5.098207291666666,
+    "silhouette": 0.21572469671567282,
+    "silhouette_sd": 0.0022557298550383944,
+    "bos_silhouette": 0.14577881495157877,
+    "fark": 0.06994588176409405,
+    "CH": 16223.460938725024,
+    "DB": 1.7798120202562906,
+    "ARI_ort": 0.9933836509565905,
+    "ARI_p10": 0.9909793781136711,
+    "ARI_min": 0.9891042950986765,
+    "en_kucuk_pay": 0.36538333333333334,
+    "inertia_dususu": NaN
+   },
+   {
+    "k": 3,
+    "inertia": 4.466040625,
+    "silhouette": 0.1711167792479197,
+    "silhouette_sd": 0.002280346886069976,
+    "bos_silhouette": 0.13278924425443014,
+    "fark": 0.038327534993489565,
+    "CH": 13506.332131127241,
+    "DB": 1.8286567897534995,
+    "ARI_ort": 0.9590690410787068,
+    "ARI_p10": 0.944936327160216,
+    "ARI_min": 0.9255115585207287,
+    "en_kucuk_pay": 0.30778333333333335,
+    "inertia_dususu": 0.12399783502329964
+   },
+   {
+    "k": 4,
+    "inertia": 4.083152083333333,
+    "silhouette": 0.15693957110246023,
+    "silhouette_sd": 0.0012899166749545609,
+    "bos_silhouette": 0.1333574652671814,
+    "fark": 0.023582105835278838,
+    "CH": 11723.72685997444,
+    "DB": 1.718915633211135,
+    "ARI_ort": 0.7108230499044461,
+    "ARI_p10": 0.4475131255414008,
+    "ARI_min": 0.4443162171372384,
+    "en_kucuk_pay": 0.2306,
+    "inertia_dususu": 0.08573333156069679
+   },
+   {
+    "k": 5,
+    "inertia": 3.7858997395833334,
+    "silhouette": 0.15583410362402597,
+    "silhouette_sd": 0.0006212010407644675,
+    "bos_silhouette": 0.13443905611832938,
+    "fark": 0.021395047505696596,
+    "CH": 10660.652463174447,
+    "DB": 1.6560540902251593,
+    "ARI_ort": 0.6975564949036837,
+    "ARI_p10": 0.530935976704387,
+    "ARI_min": 0.47462511279347075,
+    "en_kucuk_pay": 0.17991666666666667,
+    "inertia_dususu": 0.07279972376324864
+   },
+   {
+    "k": 6,
+    "inertia": 3.5266057291666666,
+    "silhouette": 0.15302268664042154,
+    "silhouette_sd": 0.001501133885211407,
+    "bos_silhouette": 0.13785448173681894,
+    "fark": 0.0151682049036026,
+    "CH": 10037.615599895787,
+    "DB": 1.670746202261048,
+    "ARI_ort": 0.8203225933259036,
+    "ARI_p10": 0.67889041869688,
+    "ARI_min": 0.4982113759446647,
+    "en_kucuk_pay": 0.14281666666666668,
+    "inertia_dususu": 0.06848940232241967
+   },
+   {
+    "k": 7,
+    "inertia": 3.3140177083333335,
+    "silhouette": 0.15312631924947104,
+    "silhouette_sd": 0.001087171409561562,
+    "bos_silhouette": 0.13521470626195273,
+    "fark": 0.01791161298751831,
+    "CH": 9542.550012433207,
+    "DB": 1.5693690883610676,
+    "ARI_ort": 0.8638626379251214,
+    "ARI_p10": 0.8228791849435455,
+    "ARI_min": 0.5725072002599899,
+    "en_kucuk_pay": 0.1338,
+    "inertia_dususu": 0.0602811987388132
+   },
+   {
+    "k": 8,
+    "inertia": 3.142573958333333,
+    "silhouette": 0.1549350768327713,
+    "silhouette_sd": 0.0012694509464029808,
+    "bos_silhouette": 0.14083201189835867,
+    "fark": 0.014103064934412629,
+    "CH": 9092.937587679231,
+    "DB": 1.5547943222357992,
+    "ARI_ort": 0.8308981613541638,
+    "ARI_p10": 0.6895679527052573,
+    "ARI_min": 0.6342620277849952,
+    "en_kucuk_pay": 0.1109,
+    "inertia_dususu": 0.051732900994733017
+   }
+  ],
+  "K": 3,
+  "eta_k2": {
+   "proposed_credit_limit": 0.7544267177581787,
+   "credit_risk_score": 0.503327488899231,
+   "housing_status=BA": 0.09991484135389328,
+   "income": 0.04615135118365288,
+   "has_other_cards": 0.02307906560599804
+  },
+  "eta_k3": {
+   "proposed_credit_limit": 0.6692765355110168,
+   "credit_risk_score": 0.4951452910900116,
+   "current_address_months_count": 0.41584351658821106,
+   "prev_address_months_count_eksik": 0.31233149766921997,
+   "housing_status=BA": 0.12103322893381119,
+   "date_of_birth_distinct_emails_4w": 0.11376313865184784,
+   "housing_status=BC": 0.1123109757900238,
+   "income": 0.06280533969402313
+  },
+  "kume_silhouette": [
+   {
+    "kume": "Yüksek limitli",
+    "silhouette": 0.1902172863483429,
+    "negatif_pay": 0.03324753324753325
+   },
+   {
+    "kume": "Yeni adresli",
+    "silhouette": 0.15099529922008514,
+    "negatif_pay": 0.03423084950949697
+   },
+   {
+    "kume": "Yerleşik",
+    "silhouette": 0.17935608327388763,
+    "negatif_pay": 0.0
+   }
+  ],
+  "negatif_silhouette": 0.021266666666666666,
+  "paylar": {
+   "Yüksek limitli": 0.3126961505127744,
+   "Yeni adresli": 0.32384095880571934,
+   "Yerleşik": 0.3634628906815063
+  },
+  "silhouette": 0.17016175389289856,
+  "silhouette_sd": 0.0010190097345419455,
+  "algoritmalar": [
+   {
+    "algoritma": "K-Means",
+    "kume": 3,
+    "gurultu": 0.0,
+    "silhouette": 0.1711154729127884,
+    "DB": 1.8291377783978817,
+    "en_kucuk_pay": 0.3063,
+    "en_buyuk_pay": 0.3588,
+    "kararlilik_ARI": 0.9203891770557189,
+    "KMeans_ile_ARI": 1.0
+   },
+   {
+    "algoritma": "Ward (hiyerarşik)",
+    "kume": 3,
+    "gurultu": 0.0,
+    "silhouette": 0.12903375923633575,
+    "DB": 2.189562264806868,
+    "en_kucuk_pay": 0.3167,
+    "en_buyuk_pay": 0.3425,
+    "kararlilik_ARI": 0.40129760442272866,
+    "KMeans_ile_ARI": 0.49397292064295417
+   },
+   {
+    "algoritma": "Gauss karışımı",
+    "kume": 3,
+    "gurultu": 0.0,
+    "silhouette": 0.15996456146240234,
+    "DB": 1.8934612302989826,
+    "en_kucuk_pay": 0.2697,
+    "en_buyuk_pay": 0.3737,
+    "kararlilik_ARI": 0.8326125814201587,
+    "KMeans_ile_ARI": 0.7551607617690919
+   },
+   {
+    "algoritma": "DBSCAN",
+    "kume": 2,
+    "gurultu": 0.3896,
+    "silhouette": 0.06425101310014725,
+    "DB": 1.1774049482286282,
+    "en_kucuk_pay": 0.003,
+    "en_buyuk_pay": 0.6074,
+    "kararlilik_ARI": NaN,
+    "KMeans_ile_ARI": 0.04000206378800832
+   }
+  ],
+  "dbscan": [
+   {
+    "eps": 0.6919613000416398,
+    "kume": 5,
+    "gurultu": 0.7057,
+    "en_buyuk_kume": 0.2839
+   },
+   {
+    "eps": 0.788644583755616,
+    "kume": 2,
+    "gurultu": 0.3896,
+    "en_buyuk_kume": 0.6074
+   },
+   {
+    "eps": 0.8741791515535127,
+    "kume": 1,
+    "gurultu": 0.2043,
+    "en_buyuk_kume": 0.7957
+   },
+   {
+    "eps": 0.9874374742070562,
+    "kume": 1,
+    "gurultu": 0.0794,
+    "en_buyuk_kume": 0.9206
+   },
+   {
+    "eps": 1.2189455106127727,
+    "kume": 1,
+    "gurultu": 0.0085,
+    "en_buyuk_kume": 0.9915
+   },
+   {
+    "eps": 1.3546944670568868,
+    "kume": 1,
+    "gurultu": 0.0017,
+    "en_buyuk_kume": 0.9983
+   }
+  ],
+  "hdbscan": {
+   "50": {
+    "kume": 0,
+    "gurultu": 1.0
+   },
+   "100": {
+    "kume": 0,
+    "gurultu": 1.0
+   },
+   "200": {
+    "kume": 0,
+    "gurultu": 1.0
+   }
+  },
+  "ward_son_birlesmeler": [
+   67.06153165291188,
+   40.46156140985655,
+   36.88352784137018,
+   33.49814871421759,
+   32.38486511168082,
+   28.433699741856124
+  ],
+  "saglamlik": {
+   "60 bin başvuruyla kurulsa (795 bin yerine)": 0.9478926431451425,
+   "Farklı başlangıç (seed), 795 bin": 0.9662486967653656,
+   "PCA 4 bileşen": 0.9017751025197761,
+   "PCA 6 bileşen": 0.9167158652478433,
+   "PCA 12 bileşen": 0.88302211224736,
+   "PCA'sız (34 sütun)": 0.8863967309375038,
+   "log(1+x) dönüşümü": 0.7974198904774896,
+   "yalnızca z-skoru": 0.4569461073086233,
+   "Ölçeksiz": 0.16919281406881875
+  }
+ },
+ "k04_profiller": {
+  "paylar": {
+   "Yüksek limitli": 0.3126961505127744,
+   "Yeni adresli": 0.32384095880571934,
+   "Yerleşik": 0.3634628906815063
+  },
+  "profil": [
+   {
+    "degisken": "income",
+    "Yüksek limitli": 0.7000000000000001,
+    "Yeni adresli": 0.6000000000000001,
+    "Yerleşik": 0.5,
+    "tümü": 0.6000000000000001
+   },
+   {
+    "degisken": "name_email_similarity",
+    "Yüksek limitli": 0.5796496793227226,
+    "Yeni adresli": 0.4338679029375976,
+    "Yerleşik": 0.5101509607623308,
+    "tümü": 0.4997465015739429
+   },
+   {
+    "degisken": "current_address_months_count",
+    "Yüksek limitli": 81.0,
+    "Yeni adresli": 14.0,
+    "Yerleşik": 98.0,
+    "tümü": 53.0
+   },
+   {
+    "degisken": "zip_count_4w",
+    "Yüksek limitli": 1302.0,
+    "Yeni adresli": 1300.0,
+    "Yerleşik": 1482.0,
+    "tümü": 1361.0
+   },
+   {
+    "degisken": "bank_branch_count_8w",
+    "Yüksek limitli": 10.0,
+    "Yeni adresli": 6.0,
+    "Yerleşik": 12.0,
+    "tümü": 10.0
+   },
+   {
+    "degisken": "date_of_birth_distinct_emails_4w",
+    "Yüksek limitli": 8.0,
+    "Yeni adresli": 12.0,
+    "Yerleşik": 8.0,
+    "tümü": 9.0
+   },
+   {
+    "degisken": "credit_risk_score",
+    "Yüksek limitli": 198.0,
+    "Yeni adresli": 104.0,
+    "Yerleşik": 87.0,
+    "tümü": 120.0
+   },
+   {
+    "degisken": "bank_months_count",
+    "Yüksek limitli": 10.0,
+    "Yeni adresli": 10.0,
+    "Yerleşik": 20.0,
+    "tümü": 15.0
+   },
+   {
+    "degisken": "proposed_credit_limit",
+    "Yüksek limitli": 1000.0,
+    "Yeni adresli": 200.0,
+    "Yerleşik": 200.0,
+    "tümü": 200.0
+   },
+   {
+    "degisken": "session_length_in_minutes",
+    "Yüksek limitli": 4.991497924139145,
+    "Yeni adresli": 6.032233615781817,
+    "Yerleşik": 4.893192219741165,
+    "tümü": 5.237647594965571
+   },
+   {
+    "degisken": "days_since_request",
+    "Yüksek limitli": 0.0139959659397316,
+    "Yeni adresli": 0.01600429694088175,
+    "Yerleşik": 0.0159768821649032,
+    "tümü": 0.0153073449946021
+   },
+   {
+    "degisken": "email_is_free",
+    "Yüksek limitli": 0.5047749306086327,
+    "Yeni adresli": 0.5994911633326859,
+    "Yerleşik": 0.5226597081145807,
+    "tümü": 0.5419483791599632
+   },
+   {
+    "degisken": "phone_home_valid",
+    "Yüksek limitli": 0.4308178124622873,
+    "Yeni adresli": 0.2867974363954166,
+    "Yerleşik": 0.4876569913721799,
+    "tümü": 0.4048370480597845
+   },
+   {
+    "degisken": "phone_mobile_valid",
+    "Yüksek limitli": 0.8744760448931976,
+    "Yeni adresli": 0.9213439502816081,
+    "Yerleşik": 0.862034476672354,
+    "tümü": 0.8851317439612372
+   },
+   {
+    "degisken": "has_other_cards",
+    "Yüksek limitli": 0.3209622269600547,
+    "Yeni adresli": 0.15519518353078268,
+    "Yerleşik": 0.20254093282897673,
+    "tümü": 0.22423832279440345
+   },
+   {
+    "degisken": "keep_alive_session",
+    "Yüksek limitli": 0.5357335371495233,
+    "Yeni adresli": 0.6033987181977083,
+    "Yerleşik": 0.5672108226711288,
+    "tümü": 0.56908711944442
+   },
+   {
+    "degisken": "prev_address_months_count_eksik",
+    "Yüksek limitli": 0.8202502111911179,
+    "Yeni adresli": 0.35670615653524956,
+    "Yerleşik": 0.9437063287985077,
+    "tümü": 0.7150073774605686
+   },
+   {
+    "degisken": "intended_balcon_amount_eksik",
+    "Yüksek limitli": 0.7267227161189107,
+    "Yeni adresli": 0.8003690036900369,
+    "Yerleşik": 0.6893846318900567,
+    "tümü": 0.7370013924720971
+   },
+   {
+    "degisken": "bank_months_count_eksik",
+    "Yüksek limitli": 0.22174262842431314,
+    "Yeni adresli": 0.3468479316372111,
+    "Yerleşik": 0.19079491536568738,
+    "tümü": 0.2510085045201883
+   },
+   {
+    "degisken": "employment_status=CA",
+    "Yüksek limitli": 0.7752242648537753,
+    "Yeni adresli": 0.7655544765973975,
+    "Yerleşik": 0.6289622044028531,
+    "tümü": 0.7189319600648563
+   },
+   {
+    "degisken": "employment_status=CB",
+    "Yüksek limitli": 0.13710527374391568,
+    "Yeni adresli": 0.12084288211303165,
+    "Yerleşik": 0.17392688675164128,
+    "tümü": 0.1452221351490398
+   },
+   {
+    "degisken": "employment_status=CC",
+    "Yüksek limitli": 0.0418600909127479,
+    "Yeni adresli": 0.014519324140609828,
+    "Yerleşik": 0.05919037615634593,
+    "tümü": 0.039304946357748345
+   },
+   {
+    "degisken": "employment_status=CD",
+    "Yüksek limitli": 0.01038255762500503,
+    "Yeni adresli": 0.030273839580501068,
+    "Yerleşik": 0.04024931735358143,
+    "tümü": 0.027679628271586147
+   },
+   {
+    "degisken": "employment_status=CE",
+    "Yüksek limitli": 0.011878997546160345,
+    "Yeni adresli": 0.0177044086230336,
+    "Yerleşik": 0.036795420645165756,
+    "tümü": 0.0228216994197404
+   },
+   {
+    "degisken": "employment_status=CF",
+    "Yüksek limitli": 0.022981616316022368,
+    "Yeni adresli": 0.05066226451738202,
+    "Yerleşik": 0.060470878944035106,
+    "tümü": 0.04557169973421016
+   },
+   {
+    "degisken": "housing_status=BA",
+    "Yüksek limitli": 0.3448167665634177,
+    "Yeni adresli": 0.041650805981744025,
+    "Yerleşik": 0.11536291871575953,
+    "tümü": 0.16324125239468723
+   },
+   {
+    "degisken": "housing_status=BB",
+    "Yüksek limitli": 0.20391407538517237,
+    "Yeni adresli": 0.23107787919984463,
+    "Yerleşik": 0.32672893832475625,
+    "tümü": 0.2573494727600005
+   },
+   {
+    "degisken": "housing_status=BC",
+    "Yüksek limitli": 0.2989701918822157,
+    "Yeni adresli": 0.6085764226063314,
+    "Yerleşik": 0.24530280430110504,
+    "tümü": 0.3797272666665828
+   },
+   {
+    "degisken": "housing_status=BD",
+    "Yüksek limitli": 0.02486825696930689,
+    "Yeni adresli": 0.02230335987570402,
+    "Yerleşik": 0.02087565625767869,
+    "tümü": 0.02258647603929111
+   },
+   {
+    "degisken": "housing_status=BE",
+    "Yüksek limitli": 0.1257331348807273,
+    "Yeni adresli": 0.09474461060400077,
+    "Yerleşik": 0.28918944173539274,
+    "tümü": 0.17510808325649788
+   },
+   {
+    "degisken": "device_os=linux",
+    "Yüksek limitli": 0.26476125346956836,
+    "Yeni adresli": 0.404198873567683,
+    "Yerleşik": 0.33847495578804565,
+    "tümü": 0.33670906138323925
+   },
+   {
+    "degisken": "device_os=macintosh",
+    "Yüksek limitli": 0.05958003137696609,
+    "Yeni adresli": 0.05565352495630219,
+    "Yerleşik": 0.04800847208330882,
+    "tümü": 0.05410263538237636
+   },
+   {
+    "degisken": "device_os=other",
+    "Yüksek limitli": 0.32727784705740376,
+    "Yeni adresli": 0.3152728685181589,
+    "Yerleşik": 0.35612512934808566,
+    "tümü": 0.33387505990648925
+   },
+   {
+    "degisken": "device_os=windows",
+    "Yüksek limitli": 0.34037571905547287,
+    "Yeni adresli": 0.21739366867352883,
+    "Yerleşik": 0.25036598153999495,
+    "tümü": 0.2678338945570316
+   }
+  ],
+  "eta2": {
+   "proposed_credit_limit": 0.6760124564170837,
+   "credit_risk_score": 0.494331419467926,
+   "current_address_months_count": 0.41242411732673645,
+   "prev_address_months_count_eksik": 0.31431400775909424,
+   "housing_status=BA": 0.11662635952234268,
+   "housing_status=BC": 0.10854987055063248,
+   "date_of_birth_distinct_emails_4w": 0.10737930238246918,
+   "income": 0.05571628361940384,
+   "housing_status=BE": 0.052504900842905045,
+   "bank_months_count": 0.03618472069501877,
+   "bank_branch_count_8w": 0.03600507602095604,
+   "phone_home_valid": 0.02995012328028679,
+   "has_other_cards": 0.026675088331103325,
+   "bank_months_count_eksik": 0.024255763739347458,
+   "zip_count_4w": 0.023693054914474487
+  },
+  "zort": [
+   {
+    "degisken": "proposed_credit_limit",
+    "Yüksek limitli": 1.2106283903121948,
+    "Yeni adresli": -0.428134024143219,
+    "Yerleşik": -0.6600715517997742
+   },
+   {
+    "degisken": "credit_risk_score",
+    "Yüksek limitli": 1.0299718379974365,
+    "Yeni adresli": -0.33043092489242554,
+    "Yerleşik": -0.5917004942893982
+   },
+   {
+    "degisken": "current_address_months_count",
+    "Yüksek limitli": 0.32317888736724854,
+    "Yeni adresli": -0.9189677834510803,
+    "Yerleşik": 0.5407501459121704
+   },
+   {
+    "degisken": "prev_address_months_count_eksik",
+    "Yüksek limitli": 0.23314200341701508,
+    "Yeni adresli": -0.7937362194061279,
+    "Yerleşik": 0.5066314339637756
+   },
+   {
+    "degisken": "housing_status=BA",
+    "Yüksek limitli": 0.49129486083984375,
+    "Yeni adresli": -0.32899126410484314,
+    "Yerleşik": -0.12954597175121307
+   },
+   {
+    "degisken": "housing_status=BC",
+    "Yüksek limitli": -0.1664000153541565,
+    "Yeni adresli": 0.4715438783168793,
+    "Yerleşik": -0.2769817113876343
+   },
+   {
+    "degisken": "date_of_birth_distinct_emails_4w",
+    "Yüksek limitli": -0.21891221404075623,
+    "Yeni adresli": 0.4734201431274414,
+    "Yerleşik": -0.233475923538208
+   },
+   {
+    "degisken": "income",
+    "Yüksek limitli": 0.292751282453537,
+    "Yeni adresli": 0.03206992894411087,
+    "Yerleşik": -0.28043511509895325
+   },
+   {
+    "degisken": "housing_status=BE",
+    "Yüksek limitli": -0.12991373240947723,
+    "Yeni adresli": -0.2114497274160385,
+    "Yerleşik": 0.3001670837402344
+   },
+   {
+    "degisken": "bank_months_count",
+    "Yüksek limitli": -0.14197857677936554,
+    "Yeni adresli": -0.1454353928565979,
+    "Yerleşik": 0.2517288625240326
+   },
+   {
+    "degisken": "bank_branch_count_8w",
+    "Yüksek limitli": 0.038954224437475204,
+    "Yeni adresli": -0.2578643262386322,
+    "Yerleşik": 0.1962406188249588
+   },
+   {
+    "degisken": "phone_home_valid",
+    "Yüksek limitli": 0.052929069846868515,
+    "Yeni adresli": -0.24047483503818512,
+    "Yerleşik": 0.16872406005859375
+   }
+  ],
+  "agac": {
+   "cv": 0.82585,
+   "gelecek": 0.8317,
+   "taban": 0.36483,
+   "rf_gelecek": 0.93402,
+   "onem": {
+    "proposed_credit_limit": 0.499,
+    "current_address_months_count": 0.404,
+    "credit_risk_score": 0.069,
+    "prev_address_months_count_eksik": 0.027,
+    "name_email_similarity": 0.0
+   }
+  },
+  "agac_kural": "|--- proposed_credit_limit <= 350.0\n|   |--- current_address_months_count <= 37.5\n|   |   |--- prev_address_months_count_eksik <= 0.5\n|   |   |   |--- class: 1\n|   |   |--- prev_address_months_count_eksik >  0.5\n|   |   |   |--- class: 1\n|   |--- current_address_months_count >  37.5\n|   |   |--- current_address_months_count <= 68.5\n|   |   |   |--- class: 2\n|   |   |--- current_address_months_count >  68.5\n|   |   |   |--- class: 2\n|--- proposed_credit_limit >  350.0\n|   |--- credit_risk_score <= 142.5\n|   |   |--- current_address_months_count <= 33.5\n|   |   |   |--- class: 1\n|   |   |--- current_address_months_count >  33.5\n|   |   |   |--- class: 0\n|   |--- credit_risk_score >  142.5\n|   |   |--- current_address_months_count <= 16.5\n|   |   |   |--- class: 0\n|   |   |--- current_address_months_count >  16.5\n|   |   |   |--- class: 0\n",
+  "agac_dugum": [
+   {
+    "id": 0,
+    "ozellik": "proposed_credit_limit",
+    "esik": 350.0,
+    "sol": 1,
+    "sag": 8,
+    "n": 100000,
+    "dagilim": [
+     0.312,
+     0.323,
+     0.365
+    ]
+   },
+   {
+    "id": 1,
+    "ozellik": "current_address_months_count",
+    "esik": 37.5,
+    "sol": 2,
+    "sag": 5,
+    "n": 61644,
+    "dagilim": [
+     0.021,
+     0.424,
+     0.555
+    ]
+   },
+   {
+    "id": 2,
+    "ozellik": "prev_address_months_count_eksik",
+    "esik": 0.5,
+    "sol": 3,
+    "sag": 4,
+    "n": 24204,
+    "dagilim": [
+     0.007,
+     0.829,
+     0.164
+    ]
+   },
+   {
+    "id": 3,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 15849,
+    "dagilim": [
+     0.003,
+     0.943,
+     0.054
+    ]
+   },
+   {
+    "id": 4,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 8355,
+    "dagilim": [
+     0.014,
+     0.613,
+     0.372
+    ]
+   },
+   {
+    "id": 5,
+    "ozellik": "current_address_months_count",
+    "esik": 68.5,
+    "sol": 6,
+    "sag": 7,
+    "n": 37440,
+    "dagilim": [
+     0.03,
+     0.162,
+     0.808
+    ]
+   },
+   {
+    "id": 6,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 13589,
+    "dagilim": [
+     0.022,
+     0.361,
+     0.617
+    ]
+   },
+   {
+    "id": 7,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 23851,
+    "dagilim": [
+     0.034,
+     0.049,
+     0.917
+    ]
+   },
+   {
+    "id": 8,
+    "ozellik": "credit_risk_score",
+    "esik": 142.5,
+    "sol": 9,
+    "sag": 12,
+    "n": 38356,
+    "dagilim": [
+     0.779,
+     0.162,
+     0.059
+    ]
+   },
+   {
+    "id": 9,
+    "ozellik": "current_address_months_count",
+    "esik": 33.5,
+    "sol": 10,
+    "sag": 11,
+    "n": 9230,
+    "dagilim": [
+     0.382,
+     0.396,
+     0.222
+    ]
+   },
+   {
+    "id": 10,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 3660,
+    "dagilim": [
+     0.151,
+     0.813,
+     0.036
+    ]
+   },
+   {
+    "id": 11,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 5570,
+    "dagilim": [
+     0.534,
+     0.122,
+     0.344
+    ]
+   },
+   {
+    "id": 12,
+    "ozellik": "current_address_months_count",
+    "esik": 16.5,
+    "sol": 13,
+    "sag": 14,
+    "n": 29126,
+    "dagilim": [
+     0.905,
+     0.087,
+     0.008
+    ]
+   },
+   {
+    "id": 13,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 5486,
+    "dagilim": [
+     0.613,
+     0.387,
+     0.0
+    ]
+   },
+   {
+    "id": 14,
+    "ozellik": null,
+    "esik": -2.0,
+    "sol": -1,
+    "sag": -1,
+    "n": 23640,
+    "dagilim": [
+     0.973,
+     0.018,
+     0.009
+    ]
+   }
+  ],
+  "sahte_egitim": [
+   {
+    "kume": "Yüksek limitli",
+    "n": 248590,
+    "pay": 0.3126961505127744,
+    "sahte": 4770,
+    "oran": 0.01918822156965284,
+    "alt": 0.01865631211461627,
+    "ust": 0.019734991300520303,
+    "kat": 1.8714789691371294,
+    "sahte_payi": 0.5852042694147958
+   },
+   {
+    "kume": "Yeni adresli",
+    "n": 257450,
+    "pay": 0.32384095880571934,
+    "sahte": 1062,
+    "oran": 0.0041250728296756654,
+    "alt": 0.0038847763424237148,
+    "ust": 0.0043801677220194095,
+    "kat": 0.40232947169562355,
+    "sahte_payi": 0.13029076186970923
+   },
+   {
+    "kume": "Yerleşik",
+    "n": 288949,
+    "pay": 0.3634628906815063,
+    "sahte": 2319,
+    "oran": 0.008025637742300544,
+    "alt": 0.0077067764031392965,
+    "ust": 0.008357580584308999,
+    "kat": 0.7827620811083017,
+    "sahte_payi": 0.284504968715495
+   }
+  ],
+  "sahte_gelecek": [
+   {
+    "kume": "Yüksek limitli",
+    "n": 73748,
+    "pay": 0.3597270390369297,
+    "sahte": 1853,
+    "oran": 0.025126105114714976,
+    "alt": 0.024021017080031327,
+    "ust": 0.02628066379352126,
+    "kat": 1.7898290255986213,
+    "sahte_payi": 0.6438498957609451
+   },
+   {
+    "kume": "Yeni adresli",
+    "n": 65955,
+    "pay": 0.3217144445907781,
+    "sahte": 366,
+    "oran": 0.005549238116897885,
+    "alt": 0.005010377188060179,
+    "ust": 0.006145695025312348,
+    "kat": 0.3952935564917833,
+    "sahte_payi": 0.1271716469770674
+   },
+   {
+    "kume": "Yerleşik",
+    "n": 65308,
+    "pay": 0.3185585163722922,
+    "sahte": 659,
+    "oran": 0.010090647393887426,
+    "alt": 0.009352412941208811,
+    "ust": 0.010886514144871086,
+    "kat": 0.7187955916845917,
+    "sahte_payi": 0.22897845726198748
+   }
+  ],
+  "dis_dogrulama": {
+   "V": 0.07231057493806387,
+   "chi2": 1071.9654628257633,
+   "p": 1.6813469947205625e-233,
+   "NMI": 0.004406868197246006,
+   "ARI": -0.0007696780199884244,
+   "kat_en_yuksek_en_dusuk": 4.5278477126803995,
+   "kat_ga": [
+    4.038009465344854,
+    5.066086121188359
+   ],
+   "kat_egitim": 4.651607950195031,
+   "genel_oran_te": 0.014038271117159567
+  },
+  "anomali": [
+   {
+    "yontem": "Isolation Forest",
+    "roc_auc": 0.6045410512726113,
+    "pr_auc": 0.02086799980391105,
+    "yakalama_ilk5": 0.10076441973592773,
+    "alt": 0.08905503977956782,
+    "ust": 0.10949204521674114
+   },
+   {
+    "yontem": "Gauss karışımı (−log olabilirlik)",
+    "roc_auc": 0.6058638064926372,
+    "pr_auc": 0.021098092187269876,
+    "yakalama_ilk5": 0.09867963863794302,
+    "alt": 0.08576785440799985,
+    "ust": 0.10843963084772283
+   },
+   {
+    "yontem": "Küme merkezine uzaklık",
+    "roc_auc": 0.5749279753183514,
+    "pr_auc": 0.01853794375527197,
+    "yakalama_ilk5": 0.08825573314801946,
+    "alt": 0.07715220811644123,
+    "ust": 0.09707300954140183
+   },
+   {
+    "yontem": "LOF",
+    "roc_auc": 0.5741123540787054,
+    "pr_auc": 0.018705372409480413,
+    "yakalama_ilk5": 0.0847810979847116,
+    "alt": 0.07464171514888103,
+    "ust": 0.09473758654060895
+   },
+   {
+    "yontem": "PCA yeniden kurma hatası",
+    "roc_auc": 0.4661741998651786,
+    "pr_auc": 0.012857776168277758,
+    "yakalama_ilk5": 0.0423905489923558,
+    "alt": 0.03588670467138565,
+    "ust": 0.050157204336513224
+   }
+  ],
+  "bagimlilik": [
+   {
+    "deneme": "Tüm 22 özellik",
+    "kat": 4.434871283571364,
+    "en_riskli_pay": 0.3620293545224403,
+    "sahte_payi": 0.6445448227936067,
+    "en_riskli_oran": 0.02499326327135543,
+    "ARI": 0.9740765678528948
+   },
+   {
+    "deneme": "Risk skoru olmadan",
+    "kat": 3.9335330525366317,
+    "en_riskli_pay": 0.40042729414519224,
+    "sahte_payi": 0.6594857539958304,
+    "en_riskli_oran": 0.02312040150075525,
+    "ARI": 0.5182859402851855
+   },
+   {
+    "deneme": "Limit olmadan",
+    "kat": 4.123252341640431,
+    "en_riskli_pay": 0.5056411607182054,
+    "sahte_payi": 0.7807505211952745,
+    "en_riskli_oran": 0.021676216935810615,
+    "ARI": 0.3456879955881299
+   },
+   {
+    "deneme": "İkisi de olmadan",
+    "kat": 2.622077530644041,
+    "en_riskli_pay": 0.40220280862978086,
+    "sahte_payi": 0.6285615010423905,
+    "en_riskli_oran": 0.021938973513146404,
+    "ARI": 0.18829275733998135
+   }
+  ]
+ },
+ "k05_zaman": {
+  "pay": [
+   {
+    "ay": 0,
+    "Yüksek limitli": 0.29531863485351856,
+    "Yeni adresli": 0.3416943521594684,
+    "Yerleşik": 0.36298701298701297
+   },
+   {
+    "ay": 1,
+    "Yüksek limitli": 0.26618868515906596,
+    "Yeni adresli": 0.3080394922425952,
+    "Yerleşik": 0.42577182259833884
+   },
+   {
+    "ay": 2,
+    "Yüksek limitli": 0.22229684842202088,
+    "Yeni adresli": 0.3910307419385453,
+    "Yerleşik": 0.3866724096394338
+   },
+   {
+    "ay": 3,
+    "Yüksek limitli": 0.39353103302061804,
+    "Yeni adresli": 0.3399984099220862,
+    "Yerleşik": 0.26647055705729583
+   },
+   {
+    "ay": 4,
+    "Yüksek limitli": 0.34734632824553024,
+    "Yeni adresli": 0.30889412722901377,
+    "Yerleşik": 0.343759544525456
+   },
+   {
+    "ay": 5,
+    "Yüksek limitli": 0.3461696403878548,
+    "Yeni adresli": 0.23935033480552786,
+    "Yerleşik": 0.41448002480661733
+   },
+   {
+    "ay": 6,
+    "Yüksek limitli": 0.3884235633459064,
+    "Yeni adresli": 0.2677501664078101,
+    "Yerleşik": 0.34382627024628354
+   },
+   {
+    "ay": 7,
+    "Yüksek limitli": 0.32767468996210364,
+    "Yeni adresli": 0.38198940553266625,
+    "Yerleşik": 0.2903359045052301
+   }
+  ],
+  "psi": {
+   "0": 0.0019523051040128627,
+   "1": 0.018138314084705735,
+   "2": 0.044950116578018486,
+   "3": 0.04948060596128601,
+   "4": 0.005445859278747917,
+   "5": 0.03564869166880351,
+   "6": 0.028181582842635947,
+   "7": 0.026730639068816325
+  },
+  "uyum": [
+   {
+    "ay": 0,
+    "silhouette": 0.17681527137756348,
+    "merkeze_uzaklik": 2.071202516555786
+   },
+   {
+    "ay": 1,
+    "silhouette": 0.18257664640744528,
+    "merkeze_uzaklik": 2.0152485370635986
+   },
+   {
+    "ay": 2,
+    "silhouette": 0.17301656802495322,
+    "merkeze_uzaklik": 2.012993335723877
+   },
+   {
+    "ay": 3,
+    "silhouette": 0.16680517295996347,
+    "merkeze_uzaklik": 2.0457777976989746
+   },
+   {
+    "ay": 4,
+    "silhouette": 0.16487246751785278,
+    "merkeze_uzaklik": 2.0128300189971924
+   },
+   {
+    "ay": 5,
+    "silhouette": 0.16033444305260977,
+    "merkeze_uzaklik": 2.0049500465393066
+   },
+   {
+    "ay": 6,
+    "silhouette": 0.16333776712417603,
+    "merkeze_uzaklik": 2.0434818267822266
+   },
+   {
+    "ay": 7,
+    "silhouette": 0.16924517850081125,
+    "merkeze_uzaklik": 2.143630027770996
+   }
+  ],
+  "ari_matris": [
+   [
+    1.0,
+    0.7869428149705832,
+    0.7519891513814275,
+    0.6628589443984874,
+    0.7548627257679873,
+    0.6192617427199016,
+    0.6998825570390514,
+    0.7130361384789973
+   ],
+   [
+    0.7869428149705832,
+    1.0,
+    0.7146190267680178,
+    0.546242381239901,
+    0.6415499735725181,
+    0.581780966063732,
+    0.6167400407626922,
+    0.5883888069387154
+   ],
+   [
+    0.7519891513814275,
+    0.7146190267680178,
+    1.0,
+    0.6002444498966027,
+    0.6122886994648998,
+    0.5159556007898409,
+    0.5913505826342511,
+    0.6826821621787715
+   ],
+   [
+    0.6628589443984874,
+    0.546242381239901,
+    0.6002444498966027,
+    1.0,
+    0.7569634758830756,
+    0.5953071980310849,
+    0.7735867238463824,
+    0.751698253973542
+   ],
+   [
+    0.7548627257679873,
+    0.6415499735725181,
+    0.6122886994648998,
+    0.7569634758830756,
+    1.0,
+    0.7304152641211911,
+    0.833640114876685,
+    0.7352596160181015
+   ],
+   [
+    0.6192617427199016,
+    0.581780966063732,
+    0.5159556007898409,
+    0.5953071980310849,
+    0.7304152641211911,
+    1.0,
+    0.6495318217030379,
+    0.5901682485465002
+   ],
+   [
+    0.6998825570390514,
+    0.6167400407626922,
+    0.5913505826342511,
+    0.7735867238463824,
+    0.833640114876685,
+    0.6495318217030379,
+    1.0,
+    0.7211313962343735
+   ],
+   [
+    0.7130361384789973,
+    0.5883888069387154,
+    0.6826821621787715,
+    0.751698253973542,
+    0.7352596160181015,
+    0.5901682485465002,
+    0.7211313962343735,
+    1.0
+   ]
+  ],
+  "ari_ort": 0.6720849599392983,
+  "ari_min": 0.5159556007898409,
+  "donuk_ari": {
+   "0": 0.8949496222809058,
+   "1": 0.7618377936375511,
+   "2": 0.7585871905842179,
+   "3": 0.7215481507366698,
+   "4": 0.7978482556055665,
+   "5": 0.6294626158771022,
+   "6": 0.7719513832045377,
+   "7": 0.7571172605493807
+  },
+  "ari_gelecek_sifirdan": 0.7996795154588403,
+  "oran": [
+   {
+    "ay": 0,
+    "Yüksek limitli": 0.020454080589077522,
+    "Yeni adresli": 0.004750961240995271,
+    "Yerleşik": 0.010088613387693972,
+    "genel": 0.011325883418906675,
+    "kat": 4.30525099059588
+   },
+   {
+    "ay": 1,
+    "Yüksek limitli": 0.016867328015071677,
+    "Yeni adresli": 0.005341880341880342,
+    "Yerleşik": 0.0076375213942617365,
+    "genel": 0.009387243378780755,
+    "kat": 3.157563804421418
+   },
+   {
+    "ay": 2,
+    "Yüksek limitli": 0.01940886699507389,
+    "Yeni adresli": 0.0038646080316636485,
+    "Yerleşik": 0.00755201449986784,
+    "genel": 0.008745866154666044,
+    "kat": 5.022208419599724
+   },
+   {
+    "ay": 3,
+    "Yüksek limitli": 0.017071281861342134,
+    "Yeni adresli": 0.002455278849526482,
+    "Yerleşik": 0.00626553953257086,
+    "genel": 0.009222451900143107,
+    "kat": 6.952889226669488
+   },
+   {
+    "ay": 4,
+    "Yüksek limitli": 0.021644533627939486,
+    "Yeni adresli": 0.0037015440002028245,
+    "Yerleşik": 0.007882446747921176,
+    "genel": 0.011371200789405674,
+    "kat": 5.847433834841213
+   },
+   {
+    "ay": 5,
+    "Yüksek limitli": 0.020142352200648816,
+    "Yeni adresli": 0.005532212885154062,
+    "Yerleşik": 0.00851244515437653,
+    "genel": 0.01182504630289215,
+    "kat": 3.640921385129938
+   },
+   {
+    "ay": 6,
+    "Yüksek limitli": 0.022920385576579792,
+    "Yeni adresli": 0.005213728333678613,
+    "Yerleşik": 0.009034443817052512,
+    "genel": 0.013405073589231566,
+    "kat": 4.3961603117145955
+   },
+   {
+    "ay": 7,
+    "Yüksek limitli": 0.028046513093624933,
+    "Yeni adresli": 0.005811910361419728,
+    "Yerleşik": 0.01148771206031938,
+    "genel": 0.014745515938167962,
+    "kat": 4.825696087778916
+   }
+  ],
+  "en_riskli_ayni": 8,
+  "tam_sira_ayni": 8,
+  "sahte_pay": [
+   0.5333333333333333,
+   0.4782971619365609,
+   0.493322203672788,
+   0.728448275862069,
+   0.6611570247933884,
+   0.589652728561304,
+   0.6641379310344827,
+   0.623249299719888
+  ]
+ },
+ "k06_adillik": {
+  "yas_kume": [
+   {
+    "grup": "Genç (<50)",
+    "Yüksek limitli": 0.3314742571481966,
+    "Yeni adresli": 0.35680246682863015,
+    "Yerleşik": 0.31172327602317323
+   },
+   {
+    "grup": "Yaşlı (50+)",
+    "Yüksek limitli": 0.5029456170993812,
+    "Yeni adresli": 0.14384676870244828,
+    "Yerleşik": 0.3532076141981705
+   }
+  ],
+  "V_grup": 0.17717517432544977,
+  "V_onluk": 0.17993714859204235,
+  "ortalama_yas": {
+   "Yüksek limitli": 36.61916255356078,
+   "Yeni adresli": 30.137518004700173,
+   "Yerleşik": 34.261958718686834
+  },
+  "politika": [
+   {
+    "grup": "Genç (<50)",
+    "FPR": 0.328445817069498,
+    "TPR": 0.6029645314981472,
+    "isaretlenen": 0.3314742571481966,
+    "sahte_orani": 0.011031816482900393
+   },
+   {
+    "grup": "Yaşlı (50+)",
+    "FPR": 0.49634034766697166,
+    "TPR": 0.7219413549039434,
+    "isaretlenen": 0.5029456170993812,
+    "sahte_orani": 0.02927854584209124
+   }
+  ],
+  "fpr_orani": 0.6617350747593757,
+  "fpr_orani_ga": [
+   0.6528506618048453,
+   0.6704315125895621
+  ],
+  "yakalama": 0.6438498957609451,
+  "isaretlenen": 0.3597270390369297,
+  "onluk": [
+   {
+    "yas": 10,
+    "FPR": 0.20003941663381947,
+    "n": 5096
+   },
+   {
+    "yas": 20,
+    "FPR": 0.24289624608967675,
+    "n": 46341
+   },
+   {
+    "yas": 30,
+    "FPR": 0.3262682085356504,
+    "n": 63322
+   },
+   {
+    "yas": 40,
+    "FPR": 0.4133994858796671,
+    "n": 56473
+   },
+   {
+    "yas": 50,
+    "FPR": 0.5086241315978599,
+    "n": 25676
+   },
+   {
+    "yas": 60,
+    "FPR": 0.4656537902052691,
+    "n": 6464
+   },
+   {
+    "yas": 70,
+    "FPR": 0.4217151848937844,
+    "n": 1339
+   },
+   {
+    "yas": 80,
+    "FPR": 0.4148148148148148,
+    "n": 284
+   },
+   {
+    "yas": 90,
+    "FPR": 0.4375,
+    "n": 16
+   }
+  ],
+  "secenekler": [
+   {
+    "secenek": "Seçilen (yaş yok)",
+    "FPR_orani": 0.6617350747593757,
+    "FPR_genc": 0.328445817069498,
+    "FPR_yasli": 0.49634034766697166,
+    "yakalama": 0.6438498957609451,
+    "isaretlenen": 0.3597270390369297,
+    "V_yas": 0.17717517432544977,
+    "ARI": 1.0
+   },
+   {
+    "secenek": "Yaş kümelemeye eklense",
+    "FPR_orani": 0.8189907244839695,
+    "FPR_genc": 0.3375870275122089,
+    "FPR_yasli": 0.4121988411100945,
+    "yakalama": 0.593815149409312,
+    "isaretlenen": 0.3531176375901781,
+    "V_yas": 0.3050438004002538,
+    "ARI": 0.4568063284892951
+   },
+   {
+    "secenek": "Yaşın vekili çıksa",
+    "FPR_orani": 0.6654454590375902,
+    "FPR_genc": 0.31774564050477433,
+    "FPR_yasli": 0.47749313815187555,
+    "yakalama": 0.6330785267546908,
+    "isaretlenen": 0.34772280511777415,
+    "V_yas": 0.14259824578574773,
+    "ARI": 0.7224973783482734
+   },
+   {
+    "secenek": "Gruba özel sınır",
+    "FPR_orani": 0.9564238053244362,
+    "FPR_genc": 0.36427251200226757,
+    "FPR_yasli": 0.3483989021043001,
+    "yakalama": 0.6177901320361362,
+    "isaretlenen": 0.36529259405592873,
+    "V_yas": NaN,
+    "ARI": NaN
+   }
+  ]
+ },
+ "ek_kitapcik": {
+  "silhouette_a": 2.8589881121233884,
+  "silhouette_b": 3.476494073867798,
+  "negatif_pay": {
+   "K-Means": 0.022,
+   "Ward (hiyerarşik)": 0.1556,
+   "Gauss karışımı": 0.0711,
+   "DBSCAN": 0.34157929226736566
+  },
+  "merkez": [
+   [
+    1.670785903930664,
+    -0.07820935547351837,
+    -0.18156705796718597,
+    0.19955916702747345,
+    0.07010137289762497
+   ],
+   [
+    -0.8453972935676575,
+    -1.0081775188446045,
+    -0.030917087569832802,
+    -0.13338224589824677,
+    0.11558103561401367
+   ],
+   [
+    -0.683861494064331,
+    0.9658681154251099,
+    0.18365269899368286,
+    -0.05321342870593071,
+    -0.1630658358335495
+   ]
+  ],
+  "pc12_varyans": 0.23558637499809265,
+  "toplam_varyans": 13.555936813354492,
+  "q_silhouette": {
+   "2": [
+    0.38433196147282916,
+    0.3335206210613251
+   ],
+   "5": [
+    0.1710034261147181,
+    0.14868634939193726
+   ]
+  },
+  "bos30": {
+   "ort": 0.13476906915505726,
+   "min": 0.12508583068847656,
+   "max": 0.14715105295181274,
+   "veriyi_gecen": 0
+  },
+  "lambda": {
+   "income": 1.8235825071025973,
+   "name_email_similarity": 0.6801412500083168,
+   "current_address_months_count": 0.2016836557760807,
+   "zip_count_4w": 0.03339263609017614,
+   "bank_branch_count_8w": -0.20705402306548676,
+   "date_of_birth_distinct_emails_4w": 0.4835875589899041,
+   "credit_risk_score": 0.9481057088346635,
+   "bank_months_count": 0.6545237053234196,
+   "proposed_credit_limit": -1.0931457793086856,
+   "session_length_in_minutes": -0.252428216769592
+  },
+  "psi_ay3": {
+   "ref": [
+    0.3126961505127744,
+    0.32384095880571934,
+    0.3634628906815063
+   ],
+   "ay3": [
+    0.39353103302061804,
+    0.3399984099220862,
+    0.26647055705729583
+   ],
+   "katki": [
+    0.018586200838999686,
+    0.0007866806611543361,
+    0.03010772446113199
+   ]
+  },
+  "eksi_bir": {
+   "medyan": {
+    "V": 0.14890422511572157,
+    "eksiklerin_en_buyuk_kumesi": 0.4404481132075472
+   },
+   "-1": {
+    "V": 0.8369599744533676,
+    "eksiklerin_en_buyuk_kumesi": 0.8655660377358491
+   }
+  },
+  "excel": [
+   {
+    "satir": 2,
+    "sahte": 0,
+    "limit": 1500.0,
+    "skor": 163,
+    "adres": 25,
+    "konut": "BC",
+    "kume": "Yüksek limitli"
+   },
+   {
+    "satir": 3,
+    "sahte": 0,
+    "limit": 1500.0,
+    "skor": 154,
+    "adres": 89,
+    "konut": "BC",
+    "kume": "Yüksek limitli"
+   },
+   {
+    "satir": 4,
+    "sahte": 0,
+    "limit": 200.0,
+    "skor": 89,
+    "adres": 14,
+    "konut": "BC",
+    "kume": "Yeni adresli"
+   },
+   {
+    "satir": 45,
+    "sahte": 1,
+    "limit": 1500.0,
+    "skor": 131,
+    "adres": 157,
+    "konut": "BA",
+    "kume": "Yüksek limitli"
+   },
+   {
+    "satir": 142,
+    "sahte": 1,
+    "limit": 1500.0,
+    "skor": 79,
+    "adres": 67,
+    "konut": "BB",
+    "kume": "Yerleşik"
+   }
+  ],
+  "sayim_gelecek": [
+   [
+    73748,
+    1853
+   ],
+   [
+    65955,
+    366
+   ],
+   [
+    65308,
+    659
+   ]
+  ]
+ }
+}
