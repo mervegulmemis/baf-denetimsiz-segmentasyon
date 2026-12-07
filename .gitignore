@@ -1,0 +1,15 @@
+# sistem / geçici
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+
+# veri önbelleği (betikler çalışınca oluşur; ham veri kod/veri_indir.py ile Kaggle'dan indirilir)
+kod/outputs/cache/
+
+# üretici betiklerin ara çıktıları ve yedekler (son hâller teslim/ içinde)
+kod/rapor/yedek/
+kod/rapor/uretilen_*.docx
+kod/rapor/*_onizleme.docx
+kod/sunum/uretilen_*.pptx
